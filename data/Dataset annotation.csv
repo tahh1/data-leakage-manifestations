@@ -1,0 +1,684 @@
+,file,pair,overlap GT,preproc GT,overlap manifestations,preprocessing manifestations,potentially_leaky_apis
+0,a-nagar∕cs4372∕blob∕main∕Decision_Tree_RF,"$invo59_$invo60_[, ]_[, ]",0.0,0.0,,,[]
+1,abhishekd17∕Anomaly-Detection∕blob∕main∕Anomaly_Detection∕main2,"$invo122_$invo124_[, ]_[, ]",1.0,0.0,train as test,,[]
+2,agazbrzezny∕MAD_SWPS_2025∕blob∕master∕wyklad_11∕wyklad_11,"$invo17_$invo18_[, ]_[, ]",0.0,0.0,,,[]
+3,ageron∕handson-mlp∕blob∕main∕01_the_machine_learning_landscape,"$invo18_$invo19_[, ]_[, ]",0.0,0.0,,,[]
+4,AIPI520∕aipi520_repo∕blob∕main∕week10∕Boosting,"$invo26_$invo27_[, ]_[, ]",0.0,0.0,,,[]
+5,Albin303∕credit-scoring-webapp∕blob∕main∕scripts∕split,"$invo87_$invo87_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+6,Albin303∕mlproject∕blob∕main∕notebook∕model_training,"$invo27_$invo28_[, ]_[, ]",1.0,0.0,train as test,,[]
+7,AlgazinovAleksandr∕STREAM-RL∕blob∕main∕Anomaly_Detection∕anomaly_detection_models,"$invo75_$invo82_[, ]_[, ]",1.0,0.0,train as test,,[]
+8,Alireza-Foroughi-uk∕FraudGuard-ML∕blob∕main∕ML_Project,"$invo185_$invo223_[, ]_[, ]",0.0,0.0,,,[]
+9,aman245002∕BBC_NEWS_CLASSIFICATION∕blob∕main∕bbc_news_classification_with_word2vec,"$invo191_$invo192_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() imblearn.over_sampling.SMOTE.fit_resample""]"
+10,aman245002∕Resume_Screening_App∕blob∕main∕resume_advanced,"$invo50_$invo51_[, ]_[, ]",0.0,1.0,,text vectorization,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit"", ""instance.method() sklearn.preprocessing.LabelEncoder.transform"", ""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.fit"", ""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.transform""]"
+11,arj7192∕fight_fraud_with_machine_learning∕blob∕main∕AppendixC∕fake_insurance_claims,"$invo70_$invo70_[, $invo108]_[, $invo116]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies""]"
+12,atilsamancioglu∕MachineLearningNotebooks∕blob∕main∕11-NaiveBayesClassifier,"$invo26_$invo27_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+13,azencot-group∕SuperLinear∕blob∕main∕demo_two_stage_training,"$invo76_$invo87_[, ]_[, ]",0.0,0.0,,,[]
+14,B-Analytics∕diPLSlib∕blob∕main∕notebooks∕demo_daPLS,"$invo55_$invo56_[, ]_[, ]",0.0,0.0,,,[]
+15,benmoseley∕harmonic-oscillator-pinn-workshop∕blob∕main∕PINN_intro_workshop_student,"$invo60_$invo68_[, ]_[, ]",0.0,0.0,,,[]
+16,Bitbol-Lab∕ProteomeLM∕blob∕main∕experiments∕interactomes∕human,"$invo161_$invo162_[, ]_[, ]",0.0,0.0,,,[]
+17,busradeveci∕ml-notebooks∕blob∕master∕ai-developer-productivity-caffeine-impact,"$invo47_$invo48_[, ]_[, ]",0.0,0.0,,,[]
+18,catherinenelson1∕from_notebooks_to_scalable∕blob∕main∕penguins_notebook,"$invo22_$invo30_[, ]_[, ]",0.0,1.0,,feature scaling,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+19,Chandan-IISc∕IITM_GenAI∕blob∕main∕IITM_DGM_Conditional_GAN,"$invo71_$invo97_[, ]_[, ]",0.0,0.0,,,[]
+20,chankjen∕Python_Data_Analysis∕blob∕main∕Ubuntu_Hospital,"$invo85_$invo86_[, ]_[, ]",0.0,1.0,,"categorical encoding
+imputation","[""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies""]"
+21,cheer932041235∕Python60DaysChallenge∕blob∕main∕day10,"$invo31_$invo32_[, ]_[, ]",0.0,1.0,,"imputation
+categorical encoding","[""module.function() pandas.get_dummies"", ""attribute/subscript pandas.DataFrame.fillna""]"
+22,chenyk1990∕mlnb∕blob∕main∕DL_DDAE,"$invo114_$invo116_[, ]_[, ]",1.0,0.0,train as test,,[]
+23,chetannihith∕python-hacktoberfest25∕blob∕main∕MLP_Using_FFNN_vs_CNN∕MLP_Using_FFNN_vs_CNN,"$invo102_$invo106_[, ]_[, ]",0.0,0.0,,,[]
+24,chiarorosa∕machine-learning-aulas∕blob∕main∕modules∕01-fundamentos∕lessons∕02_fluxo_ml,"$invo71_$invo77_[, ]_[, ]",1.0,0.0,train as test,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+25,cmu-l3∕anlp-fall2025-code∕blob∕main∕02_wordrep_classification∕bow,"$invo57_$invo67_[, ]_[, ]",0.0,0.0,,,[]
+26,czi-ai∕transcriptformer∕blob∕main∕notebooks∕celltype-classification-across-species,"$invo31_$invo32_[, ]_[, ]",0.0,0.0,,,[]
+27,d-demitrov∕ML-for-product-hypotesis∕blob∕main∕carpov_conf,"$invo15_$invo17_[, ]_[, ]",0.0,0.0,,,[]
+28,daniel-usp∕MBA-BIA-USP∕blob∕main∕Casos-Machine-Learning∕DecisionTreeRegression,"$invo51_$invo51_[, ]_[, ]",0.0,0.0,,,[]
+29,DanielWarfield1∕MLWritingAndResearch∕blob∕main∕Autoencoders,"$invo35_$invo94_[, ]_[, ]",0.0,0.0,,,[]
+30,dataforgoodfr∕13_potentiel_solaire∕blob∕main∕algorithme∕notebooks∕Test_hypotheses_potentiel_solaire,"$invo23_$invo25_[, $invo39]_[, $invo39]",1.0,0.0,train as test,,[]
+31,DavieObi∕Credit-card-fraud-detection∕blob∕main∕CC_fraud,"$invo42_$invo43_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.cut"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform"", ""instance.method() imblearn.over_sampling.SMOTE.fit_resample""]"
+32,DavieObi∕Electricity-Price-Prediction-Project∕blob∕main∕main,"$invo24_$invo25_[, ]_[, ]",0.0,0.0,,,[]
+33,DavieObi∕Housing-Price-Prediction-in-Melbourne∕blob∕main∕main,"$invo18_$invo19_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+34,DavieObi∕Indian-Flight-Price-Prediction∕blob∕main∕main,"$invo20_$invo21_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+35,DavieObi∕Smart-Loan-Recovery-System∕blob∕main∕LRS,"$invo52_$invo53_[, ]_[, ]",0.0,1.0,,feature scaling,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+36,deep-learning-indaba∕indaba-pracs-2025∕blob∕main∕practicals∕Generative_AI∕Part_2∕Probabilistic_Modeling_for_Latent_Variable_and_Implicit_Generative_Models_GenAI,"$invo107_$invo130_[, ]_[, ]",0.0,0.0,,,[]
+37,dipucriodigital∕ciencia-de-dados-e-analytics∕blob∕main∕advanced-analytics∕MNist,"$invo35_$invo45_[, ]_[, ]",0.0,0.0,,,[]
+38,Dogiye12∕Citizen-Complaint-Categorization-in-Environmental-Agencies∕blob∕main∕Citizen_Complaint_Categorization,"$invo34_$invo35_[, ]_[, ]",0.0,0.0,,,[]
+39,doriguzzi∕network-intrusion-and-anomaly-detection-with-ml∕blob∕main∕01-DecisionTree∕decision-tree-dos2019,"$invo5_$invo11_[, ]_[, ]",0.0,0.0,,,[]
+40,ebrahimgamdiwala∕ML-BOOTCAMP-25∕blob∕main∕notebooks∕ML_BootCamp_Day_2_Regression,"$invo52_$invo53_[, ]_[, ]",1.0,0.0,train as test,,"[""module.function() pandas.get_dummies"", ""instance.method() imblearn.over_sampling.SMOTE.fit_resample""]"
+41,emredeveloper∕ai-data-handbook∕blob∕main∕Classification∕spam-or-not,"$invo29_$invo55_[, ]_[, ]",0.0,0.0,,,[]
+42,EvanKomp∕aide_predict∕blob∕main∕demo∕examples,"$invo13_$invo14_[, ]_[, ]",0.0,0.0,,,[]
+43,fintech-dl-hse∕course∕blob∕main∕seminars∕01_seminar_torch_mlp,"$invo79_$invo58_[, ]_[, $invo80]",0.0,0.0,,,[]
+44,FIUBA-Posgrado-Inteligencia-Artificial∕aprendizaje_maquina_II∕blob∕main∕clase3∕hands-on∕container_version∕1-usando_mlflow_lr,"$invo26_$invo30_[, ]_[, ]",0.0,0.0,,,[]
+45,FIUBA-Posgrado-Inteligencia-Artificial∕procesamiento_lenguaje_natural∕blob∕main∕clase_1∕ejercicios∕Desafio_1,"$invo23_$invo25_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.transform""]"
+46,ForceInjection∕hands-on-ML∕blob∕main∕nju_software∕ch-03∕decision_tree,"$invo10_$invo34_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+47,fullstack-ml-academy∕full-stack-machine-learning∕blob∕main∕notepads∕Basismodule∕B04_Einführung_Python∕Beispiele_Einführung_Python,"$invo7_$invo8_[, ]_[, ]",0.0,0.0,,,[]
+48,geometric-intelligence∕neurometry∕blob∕main∕tutorials∕03_methods_estimate_manifold_topology,"$invo13_$invo14_[, ]_[, ]",1.0,0.0,train as test,,[]
+49,getml∕getml-community∕blob∕main∕demo-notebooks∕formula1,"$invo60_$invo61_[, ]_[, ]",0.0,0.0,,,[]
+50,gforconi∕UTNIA2025∕blob∕main∕NLP_1_Conceptos,"$invo23_$invo24_[, ]_[, ]",0.0,0.0,,,[]
+51,Giovanni1085∕UNIBO_MachineLearning∕blob∕main∕1_linear_regression,"$invo85_$invo86_[, ]_[, ]",1.0,0.0,train as test,,[]
+52,gmgeorg∕pypsps∕blob∕main∕notebooks∕pypsps_demo,"$invo130_$invo131_[, ]_[, ]",1.0,0.0,train as test,,[]
+53,Gnaneswar22∕Medical-diagnosis-using-AI∕blob∕main∕Lung_Cancer,"$invo26_$invo35_[, ]_[, ]",0.0,0.0,,,[]
+54,HadeelAls618∕Electricity_Demand_Predictor∕blob∕main∕nootbooks∕3-model_building,"$invo44_$invo46_[, ]_[, ]",0.0,0.0,,,[]
+55,Hana-Shamel∕ESL∕blob∕main∕hand-gesture-recognition-mediapipe∕keypoint_classification_EN,"$invo18_$invo19_[, ]_[, ]",0.0,0.0,,,[]
+56,HARZZA7781∕Machine_Learning∕blob∕main∕EDA_PART_2,"$invo81_$invo85_[, ]_[, ]",0.0,1.0,,feature selection,[]
+57,HARZZA7781∕Neural-Network-And-Deep-Learning∕blob∕main∕MADALINE_NEURAL_NETWORK,"$invo46_$invo47_[, ]_[, ]",0.0,1.0,,"feature scaling
+categorical encoding","[""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform""]"
+58,hikmatazimzade∕tennis-ai∕blob∕main∕training∕catboost,"$invo35_$invo36_[, ]_[, ]",0.0,0.0,,,[]
+59,Hosseinadeli∕transformer_brain_encoder∕blob∕main∕visualize_results,"$invo164_$invo168_[, $invo214]_[, $invo214]",0.0,0.0,,,[]
+60,HPInc∕AI-Blueprints∕blob∕main∕data-science∕classification-with-svm∕notebooks∕run-workflow,"$invo89_$invo90_[, ]_[, ]",0.0,0.0,,,[]
+61,IgnacioPardo∕Tecnologias_Exponenciales_2025∕blob∕main∕Seminario∕clase3_cross_validation,"$invo17_$invo17_[, ]_[, ]",0.0,0.0,,,[]
+62,iKubernetes∕llm-in-practise∕blob∕main∕DL_Basics∕CNN_and_RNN,"$invo321_$invo338_[, ]_[, ]",0.0,0.0,,,[]
+63,Isha-Das-06∕Flownet-AI∕blob∕main∕FlowNet_Final,"$invo74_$invo75_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+64,IvTole∕MachineLearning_InferenciaBayesiana_CUGDL∕blob∕main∕01_intro_ML∕01_ML_intro,"$invo66_$invo67_[, ]_[, ]",0.0,0.0,,,[]
+65,j-adamczyk∕molecular_ml_workshops∕blob∕master∕02_molecular_property_prediction,"$invo34_$invo39_[, ]_[, ]",0.0,0.0,,,[]
+66,Jandsy∕ml_finance_imperial∕blob∕main∕Programming_Sessions∕Programming_Session_2∕Programming_Session_2_Solution,"$invo101_$invo101_[, ]_[, ]",0.0,1.0,,"feature scaling
+categorical encoding","[""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+67,Javihaus∕Digital-Twin-in-python∕blob∕main∕notebooks∕examples∕quick_start_tutorial,"$invo33_$invo49_[, ]_[, ]",0.0,0.0,,,[]
+68,jishnu-lab∕SWING∕blob∕main∕Scripts∕SWING_MutInt_Notebook,"$invo106_$invo107_[, ]_[, ]",0.0,0.0,,,[]
+69,jlm429∕pyperch∕blob∕master∕notebooks∕hybrid_rhc_network,"$invo37_$invo43_[, ]_[, ]",0.0,0.0,,,[]
+70,jzlicuhk∕MA206-MathModeling∕blob∕main∕week12∕svm,"$invo12_$invo20_[, ]_[, ]",0.0,0.0,,,[]
+71,kakaocloud-edu∕tutorial∕blob∕main∕DataAnalyzeCourse∕src∕day3∕Lab03∕speed,"$invo24_$invo28_[, ]_[, ]",0.0,0.0,,,[]
+72,kasmya∕AI-Cosmetic-Reccomendation-System∕blob∕main∕ai_cosmetic_reccomendation_system,"$invo24_$invo25_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() imblearn.over_sampling.SMOTE.fit_resample""]"
+73,kenoma∕pytorch-fuzzy∕blob∕main∕experiments_anomaly_detection_1,"$invo64_$invo64_[$invo112, $invo77]_[$invo113, $invo94]",0.0,0.0,,,[]
+74,krbo8o5∕Crop-Disease-Detection∕blob∕main∕crop_disease_potato,"$invo174_$invo178_[, ]_[, ]",0.0,0.0,,,[]
+75,li-xiu-qi∕XiaokeAILabs∕blob∕main∕datas∕test_colbert∕test_colbertv2,"$invo72_$invo35_[, ]_[, $invo73]",1.0,0.0,,train as test,[]
+76,little-book-of∕linear-algebra∕blob∕main∕releases∕lab,"$invo2292_$invo2293_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.decomposition.PCA.fit_transform"", ""instance.method() sklearn.decomposition.PCA.transform""]"
+77,lovnishverma∕Python-Getting-Started∕blob∕main∕010_bootcamp,"$invo24_$invo25_[, ]_[, ]",0.0,0.0,,,[]
+78,Lysarthas∕Time-Transformer∕blob∕main∕time_trans_aae∕tutorial,"$invo63_$invo70_[, ]_[, ]",0.0,0.0,,,[]
+79,mac999∕AI_foundation_tutorial∕blob∕main∕2_ML_basic∕3_scikit_learn,"$invo14_$invo15_[, ]_[, ]",0.0,0.0,,,[]
+80,Madhuarvind∕zomato-data-analysis∕blob∕main∕notebooks∕zomato_eda,"$invo74_$invo75_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""module.function() pandas.get_dummies""]"
+81,Madhvendra21∕Krishi_Kalyaan1∕blob∕main∕new_model,"$invo56_$invo63_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+82,MariyaSha∕scikit_learn_simplified∕blob∕main∕ml_with_california_housing,"$invo43_$invo44_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.PolynomialFeatures.fit_transform"", ""instance.method() sklearn.preprocessing.PolynomialFeatures.fit_transform""]"
+83,maxanderoid44∕AI-course∕blob∕main∕simple-ai-project∕notebooks∕exploration,"$invo41_$invo42_[, ]_[, ]",0.0,0.0,,,[]
+84,MaxOjeda∕IIC2433∕blob∕main∕Códigos∕Actividad_DecisionTree_RandomForest_,"$invo25_$invo27_[, ]_[, ]",0.0,0.0,,,[]
+85,mcgilldinglab∕scSemiProfiler∕blob∕main∕.ipynb_checkpoints∕deconvolution_example-checkpoint,"$invo23_$invo27_[, ]_[, ]",0.0,0.0,,,[]
+86,mipypf∕practical-mi-guide∕blob∕main∕chapter3∕src∕baseline_image_density,"$invo36_$invo37_[, ]_[, ]",1.0,0.0,train as test,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+87,mirzayasirabdullahbaig07∕MNIST_Digit_Classification_Model∕blob∕main∕MNIST_Digit_Classification_Model∕Chapter_3_Exercises,"$invo26_$invo26_[, ]_[, ]",0.0,1.0,,feature scaling,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+88,MOHAMMEDFAHD∕Pytorch-Collections∕blob∕main∕transformer-models∕Hierarchical_Text_Conditional_Image_Generation_with_CLIP_Latents_in_Pytorch,"$invo190_$invo249_[, ]_[, ]",1.0,0.0,train as test,,[]
+89,MohElshamy1994∕machine-learning-course-2025∕blob∕main∕scripts∕chapter02∕PerceptronLearningRule,"$invo25_$invo48_[, ]_[, $invo60]",0.0,0.0,,,[]
+90,mohittiwari98∕diabetes-predictor-using-machine-learning∕blob∕main∕Untitled,"$invo18_$invo29_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit"", ""instance.method() sklearn.preprocessing.StandardScaler.transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+91,mohittiwari98∕Spam-E-mail-detector∕blob∕main∕E_mail_Spam_Clasifier,"$invo25_$invo33_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.transform""]"
+92,monkeywoora∕cityu-dg-cs∕blob∕main∕CS5481_Data_Engineering∕Tutorial∕tutorial_week10,"$invo186_$invo204_[, $invo219]_[, $invo219]",0.0,0.0,,,[]
+93,MosheWasserb∕BestPracticeTextClassificationDistillation∕blob∕main∕notebooks∕multilabel_HoC,"$invo42_$invo43_[, ]_[, ]",0.0,0.0,,,[]
+94,MuratKomurcu1∕ai-foundry∕blob∕main∕ml-dl-fundamentals∕admission_Predict∕Admission_Predict,"$invo12_$invo47_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+95,nathadriele∕mlops-zoomcamp-project-paris-price-house∕blob∕main∕notebook∕paris_price_house,"$invo48_$invo49_[, ]_[, ]",0.0,1.0,,feature scaling,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+96,Naviden∕Introduction-to-XAI∕blob∕main∕Theory∕Basics,"$invo30_$invo31_[, ]_[, ]",1.0,0.0,train as test (subset),,[]
+97,NGO-Algorithm-Audit∕unsupervised-bias-detection∕blob∕master∕notebooks∕COMPAS_FP,"$invo22_$invo26_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""instance.method() sklearn.preprocessing.OrdinalEncoder.fit_transform""]"
+98,NhanPhamThanh-IT∕GNB-Cancer-Cell-Classification∕blob∕main∕examples∕demo,"$invo9_$invo12_[, ]_[, ]",0.0,0.0,,,[]
+99,NhanPhamThanh-IT∕Linear-Lasso-Regression-Car-Price-Prediction∕blob∕main∕model∕model-training,"$invo22_$invo33_[, ]_[, ]",0.0,0.0,,,"[""Variable.method() pandas.DataFrame.replace"", ""Variable.method() pandas.DataFrame.replace"", ""Variable.method() pandas.DataFrame.replace""]"
+100,NhanPhamThanh-IT∕Logistic-Regression-Breast-Cancer-Classification∕blob∕main∕models∕training,"$invo21_$invo25_[, ]_[, ]",0.0,0.0,,,[]
+101,NhanPhamThanh-IT∕Logistic-Regression-Heart-Disease-Prediction∕blob∕main∕Logistic-Heart-Disease-Prediction,"$invo16_$invo17_[, ]_[, ]",1.0,0.0,train as test,,[]
+102,NhanPhamThanh-IT∕Logistic-Regression-Rock-Mine-Prediction∕blob∕main∕rock_mine_prediction,"$invo16_$invo25_[, ]_[, ]",0.0,0.0,,,[]
+103,NhanPhamThanh-IT∕Neural-Network-Breast-Cancer-Classification∕blob∕main∕models∕training,"$invo29_$invo46_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+104,NhanPhamThanh-IT∕Salary-Prediction-Streamlit-App∕blob∕main∕model∕training,"$invo22_$invo34_[, ]_[, ]",0.0,0.0,,,[]
+105,NhanPhamThanh-IT∕SVM-Diabetes-Prediction∕blob∕main∕SVM-Diabetes-Prediction,"$invo20_$invo24_[, ]_[, ]",0.0,1.0,,feature scaling,"[""instance.method() sklearn.preprocessing.StandardScaler.fit"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+106,nicholaslourie∕opda∕blob∕main∕nbs∕experiments∕analyzing-variation-due-to-random-seeds,"$invo197_$invo249_[, ]_[, ]",1.0,0.0,train as test,,[]
+107,njdldkl666699∕Another-NKUSE-Exams∕blob∕main∕软件专业课∕机器学习∕机器学习平时作业∕支持向量机∕lab6,"$invo32_$invo33_[, ]_[, ]",0.0,0.0,,,[]
+108,numerai∕signals-example-scripts∕blob∕master∕example_model,"$invo42_$invo73_[, ]_[, ]",0.0,0.0,,,[]
+109,omartood∕ds-ml-bootcamp∕blob∕main∕submissions∕AL-Cadala17∕assignment7∕spam_detection,"$invo19_$invo53_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.transform""]"
+110,owenliang∕torch-fm∕blob∕main∕torch-fm,"$invo95_$invo114_[, ]_[, ]",0.0,0.0,,,[]
+111,patrickzib∕dictionary∕blob∕main∕notebooks∕classification,"$invo8_$invo12_[, ]_[, ]",0.0,0.0,,,[]
+112,PatWalters∕practical_cheminformatics_posts∕blob∕main∕EMFP∕evaluate_embfp,"$invo25_$invo27_[, $invo32]_[, $invo32]",0.0,0.0,,,[]
+113,pavitraag∕Project-Vault∕blob∕main∕ML∕Fake_News_Classifier∕Fake_News_Classifier,"$invo79_$invo142_[, ]_[, $invo153]",0.0,0.0,,,"[""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.transform""]"
+114,platzi∕curso_fundamentos_ia_y-machine_learning∕blob∕main∕Clase13_Titanic_Modelado_min,"$invo35_$invo36_[, ]_[, ]",0.0,0.0,,,[]
+115,point8∕data-science-learning-paths∕blob∕main∕notebooks∕dl∕dl-autoencoder,"$invo10_$invo12_[, ]_[, ]",0.0,0.0,,,[]
+116,prakash-ukhalkar∕ML∕blob∕main∕02_Multiple_Linear_Regression_ML∕02_Multiple_Linear_Regression_ML,"$invo13_$invo17_[, ]_[, ]",0.0,0.0,,,[]
+117,Prashant725-create∕Plant_disease_detection∕blob∕main∕main,"$invo80_$invo117_[, ]_[, $invo125]",0.0,0.0,,,[]
+118,pydevcasts∕MLHub∕blob∕master∕GAN-SSGAN∕SSGan,"$invo114_$invo169_[, ]_[, ]",0.0,0.0,,,[]
+119,R-driste∕DataSciForestFires∕blob∕main∕notebooks∕BEFORECOST_analyze,"$invo54_$invo55_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.replace"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+120,raimonluna∕MachineLearningForStrongGravity∕blob∕main∕Lecture3_Learning_Orbital_Dynamics_and_Fourier_Neural_Operators,"$invo97_$invo128_[, ]_[, ]",0.0,0.0,,,[]
+121,rapidsai∕deployment∕blob∕main∕source∕examples∕cuml-snowflake-nb∕notebook,"$invo9_$invo12_[, ]_[, ]",0.0,0.0,,,[]
+122,RGS-AI∕AICTE_Internships∕blob∕main∕2025∕April_2025∕Crop_Fertilizer_Prediction∕Fertilizer_recommendation,"$invo54_$invo61_[, ]_[, $invo63]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+123,rickiepark∕hg-mldl2∕blob∕main∕02-2,"$invo57_$invo58_[, ]_[, ]",0.0,0.0,,,[]
+124,roberthsu2003∕machine_learning∕blob∕main∕k近鄰分類∕sklearn實作2,"$invo40_$invo41_[, ]_[, ]",0.0,0.0,train as test,,[]
+125,RobinRna∕BJTU-AILesson∕blob∕main∕【大三】机器学习∕第2次大作业∕clinvar,"$invo217_$invo218_[, ]_[, ]",,,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+126,RyanLauQF∕BloomBERT∕blob∕master∕notebook_naive_bayes_and_svc,"$invo10_$invo11_[, $invo38]_[, $invo38]",0.0,0.0,,,[]
+127,sambit-giri∕AstronomyCalc∕blob∕main∕docs∕examples∕.ipynb_checkpoints∕hubble_diagram-checkpoint,"$invo191_$invo192_[, ]_[, ]",0.0,0.0,,,[]
+128,Saseetha∕Loan_Eligibility_approval_system∕blob∕main∕train_code∕train,"$invo19_$invo19_[, ]_[, ]",1.0,1.0,Pre-split oversampling ,"categorical encoding
+imputation","[""Variable.method() pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() imblearn.over_sampling.SMOTE.fit_resample""]"
+129,Savvythelegend∕MLE∕blob∕main∕implementations∕ensembles∕sklearn_ensemble_RandomForest,"$invo9_$invo10_[, ]_[, ]",0.0,0.0,,,[]
+130,Sbolivar16∕MolecularDocking∕blob∕main∕Introduction_to_Docking_Data_Analysis_with_Linear_Regression,"$invo46_$invo47_[, ]_[, ]",1.0,0.0,train as test,,[]
+131,scylladb∕scylladb-feature-store∕blob∕main∕used_cars∕train_model,"$invo14_$invo20_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.get_dummies""]"
+132,SensorWebEdu∕SensorAI∕blob∕main∕tutorials∕regression_tutorial,"$invo65_$invo66_[, ]_[, ]",1.0,0.0,train as test,,[]
+133,shamilnabiyev∕alfa-uav-fault-detection∕blob∕master∕cross-validation∕cross-validation-average,"$invo10_$invo11_[, ]_[, ]",0.0,0.0,,,[]
+134,sischei∕SummerSchool_DL_Turin_2025∕blob∕main∕day1∕Scheidegger_Trojani∕code∕.ipynb_checkpoints∕01_BasicML_intro-checkpoint,"$invo14_$invo15_[, ]_[, ]",1.0,0.0,train as test,,[]
+135,sktime∕sktime-tutorial-pydata-global-2024∕blob∕main∕notebooks∕01_detection,"$invo84_$invo85_[, ]_[, ]",0.0,0.0,,,[]
+136,slds-lmu∕lecture_iml∕blob∕master∕exercises∕06_shapley∕code∕hw_shapley_py_sol,"$invo122_$invo130_[, ]_[, ]",0.0,0.0,,,[]
+137,som-shahlab∕aplusml∕blob∕main∕tutorials∕femr,"$invo31_$invo32_[, ]_[, ]",0.0,0.0,,,[]
+138,Soumilgit∕XYZ-Bank-Customer-Churn-Predictor∕blob∕main∕model-notebooks∕CustomerChurnProject,"$invo25_$invo26_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+139,spacetelescope∕hellouniverse∕blob∕main∕notebooks∕hello-universe∕Classifying_TESS_flares_with_CNNs∕Classifying_TESS_flares_with_CNNs,"$invo33_$invo33_[, ]_[, ]",0.0,0.0,,,[]
+140,SRINJOY59∕Capital_One_Launchpad∕blob∕main∕Notebooks∕Crop_Yield_Prediction,"$invo103_$invo108_[, ]_[, ]",0.0,1.0,,"imputation
+categorical encoding","[""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies""]"
+141,StatBiomed∕SpatialDM∕blob∕main∕tutorial∕misc_notes,"$invo17_$invo18_[, ]_[, ]",1.0,0.0,train as test,,[]
+142,stwater20∕AIS3-2025-Material∕blob∕main∕CTI_Advance∕APT_group_classification,"$invo32_$invo33_[, ]_[, ]",0.0,0.0,,,[]
+143,Subash-d∕Python_projects∕blob∕main∕Linear_reg,"$invo8_$invo14_[, ]_[, ]",1.0,0.0,train as test,,[]
+144,subhava06∕Python-wit-ML-Tasks∕blob∕main∕notebooks∕diabetics,"$invo24_$invo25_[, ]_[, ]",0.0,1.0,,imputation,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+145,sudarsun∕DA5401∕blob∕main∕archive∕2024∕assignments∕Assignment2-Solution,"$invo132_$invo134_[, ]_[, ]",1.0,0.0,train as test,,[]
+146,superorange0707∕Fuzzy_Diabetes∕blob∕main∕Notebook∕models_pipeline,"$invo28_$invo30_[, ]_[, ]",0.0,1.0,,"imputation
+feature scaling","[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+147,sycomix∕AI-DJ-Mix-Generator∕blob∕main∕ai-cuepoint-generator-demo,"$invo180_$invo195_[, ]_[, ]",,,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+148,syncora-ai∕syncora-benchmarks∕blob∕main∕Syncora_vs_Gretel_vs_MostlyAI_metrics_comparison,"$invo96_$invo97_[, ]_[, ]",0.0,0.0,,,[]
+149,syncora-ai∕synthetic-credit-default-syncora∕blob∕main∕Scripts∕UCI_Syncora_Synthetic,"$invo34_$invo35_[, ]_[, ]",1.0,0.0,train as test,,[]
+150,syncora-ai∕synthetic-personality-dataset∕blob∕main∕notebooks∕Personality_Syncora_Synthetic_1,"$invo52_$invo53_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+151,taldatech∕ee046211-deep-learning∕blob∕main∕ee046211_tutorial_03_optimization_gradient_descent,"$invo75_$invo83_[, ]_[, ]",0.0,0.0,,,[]
+152,The-Financial-Fox∕PythonforFinance∕blob∕main∕Cash-Forecasting-AI∕Cash_Forecasting_with_AI_and_Python,"$invo14_$invo15_[, ]_[, ]",0.0,0.0,,,[]
+153,TheodoreWolf∕pinns∕blob∕main∕src∕cooling∕temp_pred,"$invo67_$invo70_[, ]_[, ]",0.0,0.0,,,[]
+154,thiagorr162∕curso_aprendizado∕blob∕main∕notebooks∕arvores∕fronteira,"$invo11_$invo23_[, ]_[, $invo36]",0.0,0.0,,,[]
+155,tm9161∕MNIST∕blob∕main∕LeNet5-1,"$invo54_$invo44_[, ]_[, $invo62]",0.0,0.0,,,[]
+156,TURuibo∕CauTabBench∕blob∕main∕Sachs_Eval,"$invo16_$invo17_[, ]_[, ]",0.0,0.0,,,[]
+157,UBC-CS∕cpsc330-2025W1∕blob∕main∕lectures∕101-103-Giulia-lectures∕02_terminology-decision-trees,"$invo34_$invo37_[, ]_[, ]",0.0,0.0,,,[]
+158,uob-COMS30035∕lab_sheets_public∕blob∕main∕lab1∕lab1-intro_to_numpy_scikitlearn_answers,"$invo74_$invo87_[, ]_[, ]",0.0,1.0,,feature scaling,[]
+159,venkat-0706∕Twalyze∕blob∕main∕Twitter_Sentiment_Analysis_Using_Machine_Learning,"$invo51_$invo55_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.transform""]"
+160,vfeofanov∕mantis∕blob∕main∕getting_started∕multichannel_extract_feats,"$invo19_$invo20_[, ]_[, ]",0.0,0.0,,,[]
+161,Vicky-2901∕Spam-message-classifier∕blob∕main∕spam,"$invo40_$invo49_[, ]_[, $invo50]",0.0,0.0,,,"[""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.transform""]"
+162,volkamerlab∕ai_in_chemistry_workshop_2025∕blob∕main∕notebooks∕1_ML_DL_data_representation,"$invo273_$invo274_[, ]_[, ]",0.0,0.0,,,[]
+163,zangobot∕teaching_material∕blob∕main∕00-Pytorch,"$invo60_$invo68_[, ]_[, ]",0.0,0.0,,,[]
+164,nb_229,"$invo35_$invo41_[, ]_[, ]",0.0,1.0,,feature scaling,"[""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform""]"
+165,nb_198,"$invo24_$invo25_[, ]_[, ]",0.0,0.0,,,[]
+166,nb_186,"$invo102_$invo107_[, ]_[, ]",0.0,0.0,,,[]
+167,junaidkhan281_kernel4f2e56a724,"$invo43_$invo45_[, ]_[, ]",1.0,0.0,Train as test,,[]
+168,rajatranjan_mlds-financial-strength-of-countries,"$invo40_$invo43_[, $invo46]_[, $invo46]",0.0,1.0,,"feature scaling
+imputation","[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.RobustScaler.fit_transform"", ""instance.method() sklearn.preprocessing.RobustScaler.transform""]"
+169,2021-09-30-nb_3336,"$invo59_$invo60_[, ]_[, ]",1.0,1.0,train as test,feature selection,"[""instance.method() sklearn.preprocessing.StandardScaler.fit"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+170,alanlm_notebook-alan-le-montagner,"$invo340_$invo345_[, ]_[, ]",0.0,0.0,,,[]
+171,nb_1020,"$invo98_$invo99_[, ]_[, ]",0.0,1.0,,text vectorization,"[""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform""]"
+172,nb_232,"$invo20_$invo26_[, ]_[, ]",1.0,0.0,Train as test,,"[""instance.method() sklearn.preprocessing.MinMaxScaler.fit"", ""instance.method() sklearn.preprocessing.MinMaxScaler.transform""]"
+173,mrshukla_movie-rating-prediction,"$invo92_$invo93_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.cut""]"
+174,vinzzhang_titanic-survival-prediction,"$invo67_$invo68_[, ]_[, ]",0.0,1.0,,"Imputation
+Discretization
+Feature Scaling
+GroupBy-Aggregation
+Categorical Encoding","[""attribute/subscript Any.fillna"", ""attribute/subscript Any.fillna"", ""attribute/subscript Any.fillna"", ""module.function() pandas.cut"", ""module.function() pandas.qcut"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+175,imamirabbas_am-kernel-tf2-web-club,"$invo182_$invo193_[, ]_[, ]",0.0,0.0,,,[]
+176,2021-09-05-nb_773,"$invo80_$invo92_[, ]_[, ]",0.0,0.0,,,[]
+177,nb_1,"$invo10_$invo11_[, ]_[, ]",0.0,0.0,,,[]
+178,2021-09-04-nb_1743,"$invo201_$invo205_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies""]"
+179,nb_108,"$invo59_$invo62_[, ]_[, ]",0.0,0.0,,,[]
+180,yuankunsong_fifa19-predicting-the-value-of-players,"$invo280_$invo284_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""Variable.method() Unknown.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""Variable.method() Unknown.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""Variable.method() Unknown.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace""]"
+181,raval64_tmdb-box-office-pred,"$invo202_$invo203_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.transform"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.transform"", ""attribute/subscript pandas.DataFrame.fillna""]"
+182,avishake_first-kernel-from-a-complete-beginner,"$invo32_$invo34_[, ]_[, ]",1.0,0.0,Train as test,,[]
+183,2021-09-11-nb_86,"$invo152_$invo153_[, $invo189]_[, $invo189]",0.0,0.0,,,"[""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""attribute/subscript Unknown.fillna"", ""attribute/subscript Unknown.fillna""]"
+184,nautiyalamit_simple-classification-tasks,"$invo10_$invo12_[, ]_[, ]",0.0,0.0,,,[]
+185,agajorte_titanic-evaluating-14-distinct-algorithms,"$invo49_$invo51_[, ]_[, ]",1.0,1.0,Procedural overlap\,Imputation,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"
+186,2021-09-05-nb_1630,"$invo23_$invo25_[, ]_[, ]",1.0,0.0,Train as test,,[]
+187,nb_156,"$invo222_$invo223_[, ]_[, ]",0.0,0.0,,,[]
+188,2021-09-30-nb_619,"$invo103_$invo110_[, $invo138]_[, $invo138]",1.0,0.0,train as test,,[]
+189,rohhnd_house-prices-regression,"$invo158_$invo163_[, ]_[, ]",0.0,1.0,,imputation,"[""attribute/subscript Any.fillna"", ""attribute/subscript Any.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+190,balraj98_cyclegan-translating-edges-shoes-pytorch,"$invo176_$invo252_[, ]_[, ]",0.0,0.0,,,[]
+191,cmodingwa_predicting-housing-prices-using-xgboost,"$invo155_$invo157_[, ]_[, ]",0.0,1.0,,imputation,[]
+192,arifali77_time-series-basics-exploring-traditional-ts,"$invo152_$invo154_[, ]_[, ]",0.0,0.0,,,[]
+193,snehalshirgure_housing-price-prediciton-nb,"$invo83_$invo87_[, ]_[, ]",1.0,0.0,Train as test,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+194,2021-09-01-nb_2528,"$invo91_$invo97_[, ]_[, ]",0.0,1.0,,feature scaling,"[""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform""]"
+195,bairongmin_bai-rongmin-exo-2-fashion-mnist,"$invo62_$invo63_[, ]_[, ]",0.0,0.0,,,[]
+196,nb_226,"$invo18_$invo19_[, ]_[, ]",0.0,1.0,,Categorical Encoding,[]
+197,nb_306,"$invo18_$invo19_[, ]_[, ]",1.0,0.0,Train as test,,[]
+198,2021-09-13-nb_606,"$invo103_$invo106_[, $invo111]_[, $invo112]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.replace""]"
+199,assasgenius2_fork-of-linear-models-lasso-xgb,"$invo46_$invo63_[, ]_[, ]",0.0,1.0,,"categorical encoding
+imputation","[""module.function() pandas.get_dummies"", ""Variable.method() pandas.DataFrame.fillna""]"
+200,2021-09-20-nb_1322,"$invo16_$invo26_[, ]_[, $invo42]",0.0,0.0,,,[]
+201,nb_1253,"$invo10_$invo11_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+202,jiuzhang_aicamp-ensemble-exercise-1-complete-version,"$invo103_$invo104_[, ]_[, ]",1.0,0.0,Train as test,,[]
+203,2021-09-05-nb_1633,"$invo58_$invo92_[$invo113, $invo74]_[, $invo115]",0.0,0.0,,,[]
+204,erdicem_hotel-booking-demand-eda-logistic-smote,"$invo65_$invo67_[, $invo113]_[, $invo113]",1.0,1.0,Pre-split oversampling ,"Categorical Encoding
+feature scaling","[""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+205,nb_160,"$invo120_$invo121_[, ]_[, ]",0.0,0.0,,,[]
+206,nb_14,"$invo52_$invo53_[, ]_[, ]",0.0,0.0,,,[]
+207,carrie1_customer-insights,"$invo53_$invo56_[, ]_[, ]",0.0,1.0,,groupby-aggregation,[]
+208,coralyss_tf-idf-with-mutation-types-ensembl-model,"$invo26_$invo27_[, ]_[, ]",0.0,1.0,,text vectorization,[]
+209,nb_112,"$invo61_$invo62_[, ]_[, ]",0.0,0.0,,,[]
+210,nb_18,"$invo124_$invo125_[, ]_[, ]",0.0,1.0,,,"[""attribute/subscript pandas.DataFrame.fillna""]"
+211,satishv96_bostan-house-predicting-by-linear-regression,"$invo40_$invo43_[, ]_[, ]",0.0,0.0,,,[]
+212,2021-09-09-nb_498,"$invo9_$invo10_[, ]_[, ]",0.0,0.0,,,[]
+213,harshkothari21_100-accurate-results-with-eda-all-ml-models,"$invo257_$invo315_[, ]_[, ]",0.0,1.0,,"Imputation
+Categorical Encoding
+groupby-aggregation","[""attribute/subscript pandas.DataFrame.fillna"", ""Variable.method() Unknown.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""attribute/subscript pandas.DataFrame.replace"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform"", ""instance.method() sklearn.preprocessing.MinMaxScaler.transform""]"
+214,panamby_loan-default-prediction,"$invo81_$invo82_[, $invo85]_[, $invo85]",0.0,1.0,,"imputation
+feature selection","[""Variable.method() pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+215,2021-09-05-nb_1162,"$invo197_$invo221_[, ]_[, ]",1.0,1.0,Pre-split oversampling ,"feature scaling
+feature selection
+categorical encoding
+imputation","[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform"", ""instance.method() imblearn.over_sampling.SMOTE.fit_resample""]"
+216,nb_238,"$invo25_$invo26_[, ]_[, ]",1.0,0.0,Train as test,,[]
+217,nb_1252,"$invo20_$invo21_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.replace"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+218,2021-09-01-nb_1711,"$invo32_$invo33_[, ]_[, ]",0.0,1.0,,text vectorization,"[""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform""]"
+219,nb_1199,"$invo87_$invo88_[, ]_[, ]",1.0,0.0,Train as test,,"[""Variable.method() pandas.DataFrame.fillna""]"
+220,artgor_santander-eda-fe-fs-and-models,"$invo103_$invo107_[, ]_[, $invo143]",0.0,1.0,,feature selection,[]
+221,devisangeetha_species-classificaton,"$invo17_$invo19_[, ]_[, ]",0.0,0.0,,,[]
+222,2021-09-24-nb_2053,"$invo23_$invo24_[, ]_[, ]",1.0,0.0,Train as test,,"[""instance.method() sklearn.preprocessing.OneHotEncoder.fit""]"
+223,aryanmishra2310_machine-learning,"$invo113_$invo116_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+224,dineshseervi_complete-visualization-prediction-of-bank-lending,"$invo299_$invo344_[, ]_[, ]",0.0,1.0,,imputation,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""Variable.method() pandas.DataFrame.replace"", ""Variable.method() pandas.DataFrame.replace"", ""Variable.method() pandas.DataFrame.replace"", ""Variable.method() pandas.DataFrame.replace"", ""Variable.method() pandas.DataFrame.replace"", ""Variable.method() pandas.DataFrame.replace"", ""Variable.method() pandas.DataFrame.replace"", ""Variable.method() pandas.DataFrame.replace"", ""Variable.method() pandas.DataFrame.replace"", ""Variable.method() pandas.DataFrame.replace"", ""Variable.method() pandas.DataFrame.replace""]"
+225,nb_1276,"$invo7_$invo11_[, ]_[, ]",0.0,0.0,,,[]
+226,akspan12_titanic-problem-final,"$invo128_$invo129_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"
+227,nb_1063,"$invo14_$invo15_[, ]_[, ]",0.0,0.0,,,[]
+228,nb_1225,"$invo28_$invo32_[, ]_[, ]",0.0,0.0,,,[]
+229,suprajakom_titanic,"$invo126_$invo127_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.cut"", ""module.function() pandas.cut""]"
+230,shaijudatascience_titanic-survival-classification,"$invo177_$invo178_[, ]_[, ]",0.0,1.0,,discretization,"[""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.cut"", ""Variable.method() pandas.DataFrame.fillna"", ""module.function() pandas.qcut""]"
+231,nb_1244,"$invo4_$invo11_[, ]_[, ]",0.0,0.0,,,[]
+232,ahmedelsaied3210_simple-linear-regression,"$invo14_$invo15_[, ]_[, ]",0.0,0.0,,,[]
+233,nb_1046,"$invo125_$invo140_[, ]_[, ]",1.0,0.0,Procedural Overlap Leakage,,"[""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+234,2021-09-14-nb_100,"$invo5_$invo6_[, ]_[, ]",0.0,0.0,,,[]
+235,2021-09-20-nb_1743,"$invo318_$invo333_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.transform""]"
+236,scatteredflo_titanic-parameter-tuning-200602,"$invo302_$invo303_[, ]_[, ]",0.0,1.0,,"imputation
+categorical encoding","[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies""]"
+237,2021-09-12-nb_3074,"$invo25_$invo29_[, ]_[, ]",0.0,0.0,,,[]
+238,armagansarikey_breast-cancer-prediction-with-xgboost,"$invo8_$invo9_[, ]_[, ]",0.0,0.0,,,[]
+239,priyankacharya_titanic-second-attempt-revised,"$invo10_$invo15_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript Unknown.fillna"", ""attribute/subscript Unknown.fillna""]"
+240,samueljklee_exercise-machine-learning-competitions,"$invo45_$invo48_[, ]_[, ]",0.0,0.0,,,[]
+241,nb_231,"$invo26_$invo31_[, ]_[, ]",0.0,0.0,,,[]
+242,biphili_india-the-diabetes-captial-of-world,"$invo62_$invo63_[, ]_[, ]",0.0,1.0,,feature scaling,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+243,nb_158,"$invo105_$invo106_[, ]_[, ]",1.0,0.0,Train as test,,[]
+244,tanyanjun_final-house-price-prediction-models,"$invo521_$invo543_[, ]_[, ]",0.0,1.0,,imputation,[]
+245,anubhavjin_bank-customer-exit-using-deep-learning,"$invo25_$invo26_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+246,mete6944_titanic-projects,"$invo222_$invo223_[, ]_[, ]",0.0,1.0,,"imputation
+categorical encoding","[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""Variable.method() Unknown.replace"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+247,nb_1065,"$invo27_$invo31_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies"", ""Variable.method() Unknown.replace""]"
+248,andrewnuk_over-80-score,"$invo560_$invo561_[, ]_[, ]",0.0,1.0,,"discretization
+categorical encoding","[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.cut"", ""module.function() pandas.cut"", ""module.function() pandas.get_dummies"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies"", ""Variable.method() Unknown.fillna"", ""Variable.method() Unknown.fillna"", ""Variable.method() Unknown.fillna"", ""Variable.method() Unknown.fillna"", ""module.function() pandas.cut"", ""module.function() pandas.cut"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.cut"", ""module.function() pandas.cut"", ""module.function() pandas.get_dummies""]"
+249,2021-09-05-nb_1244,"$invo63_$invo64_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""instance.method() imblearn.over_sampling.SVMSMOTE.fit_resample"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+250,anil777_ridge-regularization-on-avito-data-practice,"$invo86_$invo133_[, ]_[, ]",0.0,1.0,,,"[""attribute/subscript pandas.DataFrame.fillna""]"
+251,2021-09-06-nb_1824,"$invo84_$invo92_[, ]_[, ]",0.0,0.0,,,[]
+252,nb_1194,"$invo54_$invo62_[, ]_[, ]",0.0,1.0,,feature scaling,[]
+253,mswieton_2019-12-13-house-prices-xgboost,"$invo50_$invo51_[, ]_[, ]",1.0,0.0,Train as test,,"[""Variable.method() pandas.DataFrame.fillna"", ""Variable.method() pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit"", ""instance.method() sklearn.preprocessing.LabelEncoder.transform""]"
+254,2021-09-12-nb_125,"$invo23_$invo24_[, ]_[, ]",0.0,0.0,,,[]
+255,2021-09-10-nb_1970,"$invo23_$invo24_[, ]_[, ]",0.0,0.0,,,[]
+256,nb_1113,"$invo113_$invo114_[, ]_[, ]",1.0,0.0,Train as test,,[]
+257,mineshjethva_autoencoders-and-gans-with-fashion-mnist,"$invo174_$invo71_[, ]_[, $invo177]",0.0,0.0,,,[]
+258,2021-09-22-nb_463,"$invo9_$invo10_[, ]_[, ]",0.0,0.0,,,[]
+259,cherifabedrazek_santander-competition-first-interaction,"$invo96_$invo97_[, ]_[, ]",0.0,1.0,,feature scaling,[]
+260,joshijai2_titanic-sklearn-stacking-ensemble-classifier,"$invo277_$invo278_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript Any.replace"", ""attribute/subscript Any.replace"", ""Variable.method() Any.replace"", ""Variable.method() Any.replace"", ""module.function() pandas.cut"", ""module.function() pandas.cut"", ""module.function() pandas.qcut"", ""module.function() pandas.cut"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() imblearn.over_sampling.SMOTE.fit_resample""]"
+261,nitinsrinath_predicting-wine-quality,"$invo48_$invo49_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+262,nb_286,"$invo63_$invo65_[, ]_[, ]",0.0,0.0,,,[]
+263,cryptrader_analysis,"$invo127_$invo139_[, ]_[, ]",0.0,0.0,,,[]
+264,nb_157,"$invo203_$invo204_[, ]_[, ]",0.0,0.0,,,[]
+265,ch00226855_knn-m-s-e,"$invo62_$invo66_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript Unknown.replace"", ""attribute/subscript Unknown.replace"", ""attribute/subscript Unknown.replace""]"
+266,2021-09-07-nb_949,"$invo74_$invo75_[, ]_[, ]",0.0,1.0,,feature scaling,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform""]"
+267,bboywillis_exercise-machine-learning-competitions,"$invo5_$invo6_[, ]_[, ]",0.0,0.0,,,[]
+268,nb_1036,"$invo118_$invo119_[, ]_[, ]",1.0,0.0,Train as test,,"[""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform""]"
+269,2021-09-27-nb_3449,"$invo203_$invo208_[, ]_[, ]",1.0,0.0,Train as test,,[]
+270,shubhamsinghgharsele_retail-mart-eda-and-sales-prediction,"$invo117_$invo118_[, $invo129]_[, $invo129]",0.0,1.0,,"Imputation
+Categorical Encoding
+Feature Scaling","[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.StandardScaler.fit"", ""instance.method() sklearn.decomposition.PCA.fit_transform"", ""instance.method() sklearn.decomposition.PCA.transform"", ""instance.method() sklearn.decomposition.PCA.transform""]"
+271,2021-09-07-nb_2921,"$invo19_$invo20_[, ]_[, ]",0.0,0.0,,,[]
+272,nb_1167,"$invo109_$invo111_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+273,shirleysix690_kernel6c531b441c,"$invo200_$invo204_[, ]_[, ]",0.0,1.0,,"Imputation
+Categorical Encoding","[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""instance.method() sklearn.feature_selection.SelectFromModel.fit"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+274,hakanahmad_indian-metro-data-kernel,"$invo117_$invo118_[, ]_[, ]",0.0,1.0,,"Imputation
+Categorical Encoding","[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies""]"
+275,adikul30_titanic,"$invo34_$invo36_[, ]_[, ]",0.0,0.0,,,[]
+276,guys191325_python-workshop-2019-sol,"$invo72_$invo76_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform"", ""instance.method() sklearn.preprocessing.MinMaxScaler.transform""]"
+277,williamfelipe_atividade,"$invo11_$invo13_[, ]_[, ]",0.0,0.0,,,[]
+278,2021-09-05-nb_2770,"$invo42_$invo43_[, ]_[, ]",1.0,0.0,train as test,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() imblearn.over_sampling.SMOTE.fit_resample"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+279,nibukdk93_wine-quality-prediction,"$invo54_$invo55_[, ]_[, ]",1.0,1.0,Pre-split oversampling ,feature scaling,"[""attribute/subscript pandas.DataFrame.replace"", ""instance.method() imblearn.over_sampling.SMOTE.fit_resample""]"
+280,speedwagon_neural-network-baseline,"$invo48_$invo50_[, ]_[, ]",0.0,1.0,,"GroupBy-Aggregation
+Feature Scaling
+Categorical Encoding","[""module.function() pandas.get_dummies""]"
+281,pradyut23_model,"$invo141_$invo142_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"
+282,2021-09-01-nb_1585,"$invo43_$invo44_[, ]_[, ]",0.0,1.0,,text vectorization,[]
+283,mahsateimourikia_house-price-predictions-comparing-models,"$invo145_$invo146_[, ]_[, ]",0.0,1.0,,"Imputation
+Categorical Encoding
+GroupBy-Aggregation","[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""Variable.method() Unknown.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit"", ""instance.method() sklearn.preprocessing.LabelEncoder.transform"", ""module.function() pandas.get_dummies""]"
+284,anubhavnatnani99_titanic-classification,"$invo51_$invo58_[, ]_[, ]",0.0,0.0,,,[]
+285,nb_1127,"$invo137_$invo139_[, ]_[, ]",1.0,0.0,Train as test,,"[""attribute/subscript Unknown.replace""]"
+286,manavtrivedi_amazon-recommender-based,"$invo81_$invo82_[, ]_[, ]",1.0,0.0,Train as test,,[]
+287,tungnguyen99tn_a-simple-neural-network,"$invo22_$invo33_[, ]_[, ]",0.0,1.0,,"feature scaling
+categorical encoding","[""module.function() pandas.get_dummies""]"
+288,nb_271,"$invo50_$invo51_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+289,roboli_fork-of-a-journey-through-titanic-9eb96c-b532f4,"$invo115_$invo117_[, ]_[, ]",1.0,0.0,Train as test,,"[""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+290,nb_247,"$invo108_$invo109_[, ]_[, ]",0.0,1.0,,"categorical encoding
+feature scaling","[""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies""]"
+291,nb_207,"$invo9_$invo10_[, ]_[, ]",0.0,0.0,,,[]
+292,nb_1114,"$invo34_$invo45_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform"", ""instance.method() sklearn.preprocessing.MinMaxScaler.transform""]"
+293,aralnorman_neural-networks-tryouts-on-kobe,"$invo88_$invo89_[, ]_[, ]",0.0,1.0,,"Discretization
+Categorical Encoding","[""module.function() pandas.cut"", ""module.function() pandas.cut"", ""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.StandardScaler.fit"", ""instance.method() sklearn.preprocessing.StandardScaler.transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+294,hbilge_stock-prices-recurrent-neural-networks-lstm-gru,"$invo139_$invo152_[, ]_[, ]",0.0,0.0,,,"[""Variable.method() Unknown.fillna""]"
+295,adarsh121_kernel5bb0de3171,"$invo140_$invo141_[, ]_[, ]",0.0,1.0,,Categorical encoding,"[""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+296,currywurscht_ki-a4-klassifizieren-mit-bernoulli-naive-bayes,"$invo31_$invo32_[, $invo34]_[, $invo34]",1.0,0.0,Train as test,,[]
+297,vinaysays_car-dekho-regression-models,"$invo64_$invo65_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies""]"
+298,2021-09-27-nb_4381,"$invo26_$invo37_[, ]_[, ]",0.0,0.0,,,[]
+299,subhadipmaity_will-you-be-hired,"$invo380_$invo381_[, ]_[, ]",0.0,1.0,,feature scaling,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform""]"
+300,nb_246,"$invo15_$invo16_[, ]_[, ]",0.0,0.0,,,[]
+301,nb_1017,"$invo51_$invo64_[, ]_[, ]",0.0,0.0,,,[]
+302,azumakohei_kernel3e15558e74,"$invo95_$invo96_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.transform"", ""attribute/subscript pandas.DataFrame.fillna""]"
+303,2021-09-13-nb_3144,"$invo126_$invo132_[, $invo168]_[, $invo168]",0.0,1.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit"", ""instance.method() sklearn.preprocessing.LabelEncoder.transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.transform"", ""instance.method() sklearn.impute.SimpleImputer.fit_transform"", ""instance.method() sklearn.impute.SimpleImputer.transform""]"
+304,nb_225,"$invo20_$invo33_[, ]_[, ]",0.0,1.0,,categorical encoding,[]
+305,nb_1314,"$invo44_$invo46_[, ]_[, ]",0.0,0.0,,,[]
+306,zebra69_performance-over-80-notebook-on-titanic,"$invo177_$invo178_[, ]_[, ]",0.0,1.0,,"Categorical Encoding
+Discretization
+GroupBy-Aggregation",[]
+307,nb_236,"$invo37_$invo38_[, ]_[, ]",0.0,0.0,,,[]
+308,smaelmaq_titanic-simple-classification,"$invo113_$invo114_[, ]_[, ]",0.0,0.0,,,[]
+309,kyerim_m-porto-seguro-exploratory-analysis-and-prediction,"$invo236_$invo241_[, $invo255]_[, $invo255]",0.0,0.0,,,"[""Variable.method() pandas.DataFrame.replace"", ""Variable.method() pandas.DataFrame.replace"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+310,nb_1246,"$invo11_$invo12_[, ]_[, ]",0.0,0.0,,,[]
+311,jonnyevans_multiclass-svm,"$invo29_$invo30_[, ]_[, ]",1.0,1.0,Procedural Overlap Leakage,Dimensionality reduction,"[""module.function() sklearn.preprocessing.scale""]"
+312,kabure_baseline-eda-and-attrition-prediction-pipeline,"$invo284_$invo287_[, ]_[, ]",0.0,1.0,,"imputation
+categorical encoding","[""module.function() pandas.get_dummies"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace""]"
+313,swagatambiswas_complete-categorical-classifier-with-full-eda,"$invo275_$invo276_[$invo418, $invo414]_[$invo418, $invo414]",1.0,0.0,Procedural Overlap Leakage,,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+314,2021-09-03-nb_2630,"$invo83_$invo84_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform""]"
+315,nb_1315,"$invo126_$invo127_[, ]_[, ]",0.0,0.0,,,[]
+316,nb_275,"$invo34_$invo35_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+317,nb_17,"$invo126_$invo127_[, ]_[, ]",1.0,0.0,Train as test,,[]
+318,2021-09-27-nb_1060,"$invo42_$invo31_[, ]_[, ]",0.0,0.0,,,[]
+319,albinahaliti_nifty-indices-dataset,"$invo31_$invo32_[, ]_[, ]",0.0,0.0,,,[]
+320,nb_1155,"$invo50_$invo63_[, ]_[, ]",0.0,0.0,,,[]
+321,nb_110,"$invo18_$invo23_[, ]_[, ]",0.0,0.0,,,[]
+322,siddheshshelke_twitter-sample-data,"$invo122_$invo123_[, ]_[, ]",0.0,1.0,,text vectorization,"[""Variable.method() pandas.DataFrame.replace"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform""]"
+323,alturutin_moa-eda-means-baseline,"$invo144_$invo146_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform""]"
+324,bibek777_bert-baseline,"$invo152_$invo193_[, ]_[, ]",0.0,0.0,,,[]
+325,kinkpunk_my-forecasting-covid19-week-2,"$invo46_$invo50_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+326,colladete_over-0-8-with-votingclassifier,"$invo136_$invo137_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+327,nb_276,"$invo38_$invo39_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+328,liumeilin_prediction-of-quality-of-wine,"$invo49_$invo51_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.cut"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+329,nb_296,"$invo35_$invo122_[$invo230, $invo116]_[, $invo230]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform"", ""Variable.method() pandas.DataFrame.fillna"", ""Variable.method() pandas.DataFrame.fillna""]"
+330,2021-09-16-nb_318,"$invo25_$invo28_[, ]_[, ]",1.0,0.0,Train as test,,"[""attribute/subscript Unknown.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"
+331,w415146142_try-again-titanic-survival-set-more-features,"$invo90_$invo91_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.fillna"", ""Variable.method() Unknown.fillna"", ""Variable.method() Unknown.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"
+332,nb_102,"$invo53_$invo66_[, ]_[, ]",0.0,1.0,,"imputation
+categorical encoding","[""Variable.method() Unknown.fillna"", ""module.function() pandas.get_dummies""]"
+333,2021-09-10-nb_322,"$invo73_$invo81_[, ]_[, ]",0.0,0.0,,,"[""Variable.method() pandas.DataFrame.fillna""]"
+334,nb_1044,"$invo42_$invo49_[, ]_[, ]",0.0,0.0,,,[]
+335,rangarajansaranathan_personal-loan-analysis-using-supervised-learning,"$invo271_$invo272_[, $invo347]_[, $invo347]",1.0,0.0,Train as test,,"[""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+336,2021-09-10-nb_2760,"$invo53_$invo54_[, ]_[, ]",0.0,1.0,,feature scaling,[]
+337,2021-09-09-nb_1559,"$invo127_$invo128_[, ]_[, ]",0.0,1.0,,text vectorization,"[""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.TfidfTransformer.fit_transform""]"
+338,spscientist_titanic-how-rose-survives-and-why-jack-dies,"$invo46_$invo47_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+339,nb_101,"$invo53_$invo87_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies""]"
+340,nb_111,"$invo67_$invo68_[, $invo72]_[, $invo72]",0.0,0.0,,,[]
+341,2021-09-21-nb_1239,"$invo34_$invo52_[, ]_[, ]",0.0,0.0,,,[]
+342,nb_235,"$invo55_$invo60_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform"", ""instance.method() sklearn.preprocessing.MinMaxScaler.transform""]"
+343,2021-09-01-nb_1093,"$invo58_$invo59_[, ]_[, ]",0.0,1.0,,text vectorization,"[""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.fit_transform""]"
+344,nb_305,"$invo18_$invo19_[, ]_[, ]",1.0,0.0,Train as test,,[]
+345,adhishk1_titanic-dataset-predictions,"$invo120_$invo121_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"
+346,ashishkhuraishy_the-pubg-challenge-advanced-regression,"$invo22_$invo23_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+347,nb_1254,"$invo22_$invo23_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+348,cmuckenfuss_league-of-legends-muckenfuss,"$invo549_$invo550_[, ]_[, ]",0.0,1.0,,groupby-aggregation,[]
+349,karenfang_my-first-titanic,"$invo149_$invo150_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.cut"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.qcut""]"
+350,ayushsharma1995_hcde-530-mini-project-2b,"$invo139_$invo140_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""instance.method() imblearn.over_sampling.SMOTE.fit_sample""]"
+351,nb_124,"$invo74_$invo75_[, ]_[, ]",0.0,1.0,,"feature scaling
+categorical encoding
+imputation","[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""module.function() pandas.get_dummies""]"
+352,sumeetavg_zomato-xgboost-gradentboosting,"$invo38_$invo39_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""attribute/subscript pandas.DataFrame.replace""]"
+353,2021-09-06-nb_1417,"$invo63_$invo82_[, ]_[, ]",0.0,1.0,,"feature scaling
+dimensionality reduction","[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.decomposition.PCA.fit_transform""]"
+354,nb_196,"$invo35_$invo36_[, ]_[, ]",1.0,0.0,Train as test,,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace""]"
+355,nb_1251,"$invo18_$invo19_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+356,nb_1316,"$invo158_$invo179_[, ]_[, ]",0.0,0.0,,,[]
+357,shalkumari_assignment2,"$invo32_$invo42_[, ]_[, ]",1.0,1.0,Train as test,categorical encoding,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+358,nb_1202,"$invo47_$invo48_[, $invo55]_[, $invo55]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+359,2021-09-12-nb_1942,"$invo32_$invo35_[, ]_[, ]",1.0,0.0,Procedural Overlap Leakage,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+360,aniketawachar_analysing-car-mpg-data-set-using-clustering-pca,"$invo27_$invo28_[, ]_[, ]",0.0,1.0,,imputation,"[""Variable.method() pandas.DataFrame.replace"", ""Variable.method() Unknown.fillna""]"
+361,sachinsharma1123_accuracy-score-of-83-with-logistic-regression,"$invo40_$invo41_[, ]_[, ]",0.0,0.0,,,[]
+362,nb_1212,"$invo58_$invo64_[, ]_[, ]",0.0,0.0,,,[]
+363,rajoriyas_covid19-local-us-ca-forecasting-week-1,"$invo14_$invo30_[, ]_[, ]",1.0,0.0,Train as test,,"[""instance.method() sklearn.preprocessing.PolynomialFeatures.fit_transform"", ""instance.method() sklearn.preprocessing.PolynomialFeatures.fit_transform""]"
+364,dwdkills_heart-disease-analysis-and-ml,"$invo76_$invo77_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+365,rayudumvnc_mushroom-svm,"$invo33_$invo35_[, ]_[, ]",0.0,1.0,,categorical encoding,[]
+366,alabouchsalaheddine_exercise-machine-learning-competitions,"$invo22_$invo23_[, ]_[, ]",0.0,0.0,,,[]
+367,adithyabshetty100_coronary-heart-disease-prediction,"$invo198_$invo199_[, ]_[, ]",0.0,1.0,,feature scaling,"[""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform""]"
+368,gyige12_exercise-machine-learning-competitions,"$invo5_$invo6_[, ]_[, ]",0.0,0.0,,,[]
+369,svetlanaiyshanina_kernel7cdcd87b5c,"$invo48_$invo49_[, ]_[, ]",1.0,0.0,Train as test,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+370,padmarajg_house-price-count-encoding-and-simple-imputer,"$invo167_$invo179_[, ]_[, $invo188]",0.0,1.0,,"Imputation
+Categorical Encoding","[""instance.method() sklearn.impute.SimpleImputer.fit_transform"", ""instance.method() sklearn.impute.SimpleImputer.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+371,lider123_salesforecasting,"$invo19_$invo20_[, ]_[, ]",1.0,0.0,Train as test,,[]
+372,kaggluserjp_fork-of-fork-of-kernel4136fd523d,"$invo101_$invo107_[, ]_[, ]",0.0,1.0,,imputation,"[""attribute/subscript Unknown.fillna"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform"", ""module.function() pandas.get_dummies""]"
+373,ipan88_titanic,"$invo46_$invo48_[, ]_[, ]",1.0,0.0,Train as test,,"[""module.function() pandas.get_dummies""]"
+374,rbehd6129_lev-1-titanic-2,"$invo228_$invo229_[, ]_[, ]",0.0,1.0,,discretization,"[""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.qcut"", ""attribute/subscript pandas.DataFrame.replace""]"
+375,nb_1058,"$invo15_$invo22_[, ]_[, ]",1.0,0.0,Train as test,,[]
+376,theredonebastard_ryzhstaralsya,"$invo205_$invo207_[, $invo220]_[, $invo223]",0.0,0.0,,,[]
+377,nb_16,"$invo60_$invo71_[, ]_[, ]",0.0,0.0,,,[]
+378,suleymanbat_regression-model,"$invo56_$invo60_[, ]_[, ]",0.0,0.0,,,[]
+379,nb_1012,"$invo21_$invo22_[, ]_[, ]",0.0,0.0,,,[]
+380,rvarvade_rain-prediction-australia,"$invo232_$invo246_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform"", ""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform""]"
+381,jruots_forecasting-video-game-sales,"$invo137_$invo144_[, ]_[, ]",0.0,1.0,,"categorical encoding
+imputation","[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies""]"
+382,pratyushnathsahu_titanic-dataset-kaggle,"$invo69_$invo70_[, ]_[, ]",0.0,1.0,,"Imputation
+Discretization
+Categorical Encoding","[""instance.method() sklearn.impute.SimpleImputer.fit_transform"", ""instance.method() sklearn.impute.SimpleImputer.fit_transform"", ""instance.method() sklearn.impute.SimpleImputer.fit_transform"", ""module.function() pandas.qcut"", ""module.function() pandas.cut"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+383,2021-09-30-nb_195,"$invo143_$invo144_[, ]_[, ]",0.0,1.0,,"feature scalin
+categorical encoding","[""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.StandardScaler.fit"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+384,y09255_my-titanic-prediction-test-ver2,"$invo289_$invo290_[, ]_[, ]",1.0,0.0,Train as test,,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.qcut"", ""attribute/subscript pandas.DataFrame.replace""]"
+385,nb_164,"$invo47_$invo48_[, ]_[, ]",0.0,0.0,,,[]
+386,2021-09-12-nb_606,"$invo65_$invo66_[, ]_[, ]",0.0,0.0,,,[]
+387,aonursert_ml-hw-2-university-classification-with-log-reg,"$invo12_$invo13_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.get_dummies""]"
+388,nb_188,"$invo199_$invo200_[, ]_[, ]",0.0,1.0,,"imputation
+categorical encoding","[""Variable.method() pandas.DataFrame.replace""]"
+389,nb_315,"$invo12_$invo13_[, ]_[, ]",0.0,0.0,,,[]
+390,nb_174,"$invo28_$invo29_[, ]_[, ]",0.0,1.0,,feature scaling,[]
+391,davala_eda-random-forest-adaboosting-and-gradient-boos,"$invo58_$invo59_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies""]"
+392,nb_1255,"$invo17_$invo18_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+393,nb_298,"$invo16_$invo17_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform""]"
+394,binhlc_sars-cov-2-exponential-model-week-2,"$invo49_$invo50_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna""]"
+395,nb_258,"$invo189_$invo190_[, ]_[, ]",1.0,0.0,Train as test,,[]
+396,arpitajena_lb-0-287-lgbm-avg-of-kernel-outputs,"$invo39_$invo41_[, $invo53]_[, $invo53]",0.0,0.0,,,"[""Variable.method() pandas.DataFrame.replace"", ""Variable.method() pandas.DataFrame.replace"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+397,evezzoli_centernet-with-map-evaluation,"$invo201_$invo202_[, ]_[, ]",1.0,0.0,Train as test,,[]
+398,nb_240,"$invo26_$invo27_[, ]_[, ]",1.0,0.0,Train as test,,[]
+399,shubham219_nlp-starter-with-different-models,"$invo148_$invo149_[, ]_[, ]",0.0,1.0,,text vectorization,"[""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.fit_transform""]"
+400,nb_15,"$invo107_$invo108_[, ]_[, ]",0.0,0.0,,,[]
+401,winterhd_aicamp-decision-tree-exercise-2,"$invo92_$invo93_[, ]_[, $invo103]",0.0,1.0,,"Imputation
+Categorical Encoding
+GroupBy-Aggregation","[""attribute/subscript pandas.DataFrame.fillna"", ""Variable.method() Unknown.fillna"", ""Variable.method() Unknown.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies""]"
+402,gregbrunk_foresttype-viztree,"$invo127_$invo129_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+403,balraj98_cyclegan-facades-segmentation-translation-pytorch,"$invo196_$invo269_[, ]_[, ]",0.0,0.0,,,[]
+404,nb_243,"$invo60_$invo61_[, ]_[, ]",0.0,1.0,,imputation,"[""Variable.method() pandas.DataFrame.replace"", ""instance.method() sklearn_pandas.CategoricalImputer.fit_transform"", ""instance.method() sklearn_pandas.CategoricalImputer.fit_transform"", ""instance.method() sklearn_pandas.CategoricalImputer.fit_transform"", ""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+405,manjeetsingh_naive-bayes-for-disaster-tweets,"$invo106_$invo112_[, ]_[, ]",0.0,1.0,,text vectorization,"[""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform""]"
+406,2021-09-09-nb_1731,"$invo20_$invo21_[, ]_[, ]",0.0,0.0,,,[]
+407,2021-09-14-nb_65,"$invo11_$invo12_[, ]_[, ]",0.0,1.0,,categorical encoding,[]
+408,monap93_exercise-machine-learning-competitions,"$invo17_$invo18_[, ]_[, ]",0.0,0.0,,,[]
+409,nb_1221,"$invo125_$invo138_[, ]_[, ]",0.0,0.0,,,[]
+410,ridallah_an-interactive-data-science-tutorial,"$invo110_$invo112_[, ]_[, ]",0.0,1.0,,"categorical encoding
+imputation","[""module.function() pandas.get_dummies"", ""attribute/subscript Any.fillna"", ""attribute/subscript Any.fillna"", ""attribute/subscript Any.fillna"", ""module.function() pandas.get_dummies""]"
+411,nb_1057,"$invo28_$invo61_[, ]_[, ]",0.0,0.0,,,[]
+412,andy6804tw_digit-recognizer-using-t-sne-xgboost-1-1-gpu,"$invo47_$invo48_[, ]_[, ]",1.0,0.0,Train as test,,[]
+413,nb_1309,"$invo197_$invo199_[, ]_[, ]",0.0,0.0,,,[]
+414,nb_302,"$invo110_$invo111_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+415,rahulatrkm_final-training,"$invo76_$invo78_[, ]_[, ]",0.0,0.0,,,[]
+416,nb_1066,"$invo18_$invo19_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies"", ""Variable.method() Unknown.replace""]"
+417,chronisk_logistic-regression-xr,"$invo108_$invo114_[, ]_[, ]",1.0,0.0,Train as test,,[]
+418,nb_1064,"$invo5_$invo6_[, ]_[, ]",0.0,0.0,,,[]
+419,swetapadmadalai_exercise-your-first-machine-learning-model,"$invo11_$invo13_[, ]_[, ]",1.0,0.0,Train as test,,[]
+420,samuelkurabachew_titanic-predicting-survivors-beginners-notebook,"$invo69_$invo70_[, ]_[, ]",0.0,1.0,,"imputation
+catgeorical encoding","[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies""]"
+421,latimerb_lanl-getting-started-mlp-rf-ensembles,"$invo91_$invo93_[, ]_[, ]",0.0,0.0,,,[]
+422,thiagoandrade_xgboost-dt-rfr-e-svr,"$invo138_$invo139_[, ]_[, ]",0.0,1.0,,groupby-aggregation,"[""attribute/subscript Unknown.fillna"", ""attribute/subscript Unknown.fillna"", ""attribute/subscript Unknown.fillna"", ""attribute/subscript Unknown.fillna""]"
+423,nb_19,"$invo11_$invo12_[, ]_[, ]",0.0,0.0,,,[]
+424,pawan2905_jantahack-healthcare-analytics,"$invo132_$invo133_[, $invo141]_[, $invo141]",0.0,1.0,,categorical encoding,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+425,nb_1174,"$invo21_$invo24_[, ]_[, ]",0.0,0.0,,,[]
+426,zusmani_how-to-get-to-top-25-with-simple-model-sklearn,"$invo111_$invo114_[, ]_[, ]",0.0,1.0,,"imputation
+catgeorical encoding
+feature scaling","[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies""]"
+427,nb_272,"$invo67_$invo68_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+428,rj81309050_titanic-survival-prediction,"$invo103_$invo108_[, ]_[, ]",0.0,1.0,,"GroupBy-Aggregation
+Categorical Encoding","[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies""]"
+429,akmuthun_customer-churn-prediction,"$invo171_$invo172_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""Variable.method() pandas.DataFrame.replace"", ""module.function() pandas.get_dummies""]"
+430,nb_1215,"$invo27_$invo28_[, ]_[, ]",0.0,1.0,,text vectorization,[]
+431,williamu32_blend-stack-prediction-regression,"$invo294_$invo313_[, ]_[, $invo317]",0.0,1.0,,imputation,"[""instance.method() sklearn.impute.KNNImputer.fit_transform"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies""]"
+432,angithavelayudhan_kernel4ead4ab033,"$invo5_$invo6_[, ]_[, ]",0.0,0.0,,,[]
+433,rohandesai24_housing-price-prediction-regularization,"$invo266_$invo268_[, ]_[, ]",0.0,1.0,,"imputation
+categorical encoding","[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.RobustScaler.fit_transform"", ""instance.method() sklearn.preprocessing.RobustScaler.transform""]"
+434,shivanikulkarni_big-mart-sales,"$invo71_$invo72_[, $invo102]_[, $invo104]",0.0,1.0,,Imputation,"[""module.function() pandas.cut"", ""attribute/subscript pandas.DataFrame.replace"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""module.function() pandas.get_dummies""]"
+435,arindamandypal_titanic-tutorial-submission,"$invo16_$invo17_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+436,maistrishid_recession-detection-in-african-countries,"$invo41_$invo42_[$invo82, $invo50]_[$invo82, $invo50]",0.0,0.0,,,"[""instance.method() imblearn.under_sampling.RandomUnderSampler.fit_resample"", ""instance.method() imblearn.over_sampling.RandomOverSampler.fit_resample"", ""instance.method() imblearn.over_sampling.SMOTE.fit_resample""]"
+437,yoshitakaito_price-predict-ver3,"$invo191_$invo192_[, ]_[, ]",0.0,1.0,,imputation,"[""Variable.method() Unknown.fillna"", ""Variable.method() Unknown.fillna""]"
+438,nb_1307,"$invo139_$invo140_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.cut"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+439,hjoner_my-first-kernel,"$invo129_$invo130_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+440,2021-09-28-nb_1940,"$invo7_$invo8_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform""]"
+441,nb_274,"$invo40_$invo41_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+442,nb_1274,"$invo57_$invo60_[, ]_[, ]",1.0,0.0,train as test,,[]
+443,anujjangra_kernel695fb13378,"$invo63_$invo64_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+444,deexithreddy_breast-cancer-classification-wisconsin,"$invo12_$invo13_[, ]_[, ]",0.0,0.0,,,[]
+445,2021-09-11-nb_605,"$invo21_$invo24_[, ]_[, ]",0.0,0.0,,,[]
+446,autcharaporn_na-ve-bayes,"$invo9_$invo24_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+447,haythemhsine_house-prices-by-haythem-hsine,"$invo42_$invo49_[, ]_[, ]",0.0,1.0,,"Categorical Encoding
+Imputation
+Dimensionality Reduction","[""module.function() pandas.get_dummies"", ""Variable.method() pandas.DataFrame.fillna"", ""instance.method() sklearn.decomposition.PCA.fit_transform""]"
+448,taruntiwarihp_phishing-sites-detector-complete-info-about-it,"$invo75_$invo81_[, ]_[, ]",0.0,1.0,,text vectorization,"[""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform""]"
+449,dhananjay0508_wine-quality,"$invo18_$invo20_[, ]_[, ]",0.0,0.0,,,[]
+450,nb_1277,"$invo13_$invo14_[, ]_[, ]",1.0,0.0,procedural overlap,,[]
+451,amitdoda_quora-amit-doda,"$invo217_$invo230_[, ]_[, ]",0.0,0.0,,,[]
+452,nb_1182,"$invo90_$invo92_[, $invo110]_[, $invo110]",0.0,0.0,,,[]
+453,yunbyeong_hw5-2,"$invo43_$invo44_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.qcut"", ""module.function() pandas.qcut"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"
+454,nb_178,"$invo121_$invo122_[, ]_[, ]",0.0,0.0,,,[]
+455,godwinmadho_housing-prices-in-progress,"$invo122_$invo123_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"
+456,balraj98_cyclegan-translating-paintings-photos-pytorch,"$invo170_$invo260_[, ]_[, ]",0.0,0.0,,,[]
+457,sarthakbatra_titanic-eda-and-logistic-regression,"$invo165_$invo167_[, $invo186]_[, $invo186]",0.0,1.0,,imputation,"[""module.function() pandas.get_dummies""]"
+458,abdelmalek1_diamonds,"$invo69_$invo70_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+459,nb_187,"$invo103_$invo108_[, ]_[, ]",0.0,0.0,,,[]
+460,chickandmushroom_logistic-regression,"$invo12_$invo15_[, ]_[, ]",1.0,0.0,Train as test,,[]
+461,nb_194,"$invo29_$invo30_[, ]_[, ]",1.0,0.0,Train as test,,[]
+462,nb_241,"$invo26_$invo27_[, ]_[, ]",1.0,0.0,Train as test,,[]
+463,mihirchate95_exercise-random-forests,"$invo5_$invo6_[, ]_[, ]",0.0,0.0,,,[]
+464,rawneq_timesseriesforcastingexamplekaggle,"$invo71_$invo184_[, ]_[, ]",1.0,0.0,Train as test,,[]
+465,nb_303,"$invo102_$invo103_[, ]_[, ]",0.0,0.0,,,[]
+466,nb_228,"$invo100_$invo101_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit"", ""instance.method() sklearn.preprocessing.StandardScaler.transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+467,brendan45774_titanic-how-i-become-the-top-1,"$invo70_$invo71_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+468,mknorps_titanic-with-decision-trees,"$invo165_$invo169_[, ]_[, ]",0.0,0.0,,,[]
+469,nb_1038,"$invo66_$invo67_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.get_dummies""]"
+470,nb_1306,"$invo61_$invo62_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.cut""]"
+471,nb_100,"$invo55_$invo69_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""Variable.method() Unknown.fillna"", ""module.function() pandas.get_dummies""]"
+472,nb_1175,"$invo19_$invo27_[, ]_[, ]",0.0,0.0,,,[]
+473,nb_1177,"$invo28_$invo44_[, ]_[, ]",0.0,0.0,,,[]
+474,nb_1025,"$invo14_$invo16_[, ]_[, ]",0.0,0.0,,,[]
+475,kasikrit_exercise-modeling-from-scratch,"$invo20_$invo23_[, ]_[, ]",1.0,0.0,Train as test,,[]
+476,nb_1204,"$invo61_$invo62_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.transform""]"
+477,kwaleed_titanic-competition,"$invo57_$invo68_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+478,viveksharma123456789_kernel7f0f5a1c50,"$invo121_$invo122_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"
+479,ashwinajith_housing-price-prediction,"$invo207_$invo219_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"
+480,nb_1173,"$invo159_$invo160_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""Variable.method() Unknown.fillna"", ""Variable.method() Unknown.fillna"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit""]"
+481,ayushigaur_world-values-survey-wave-6-abortion,"$invo19_$invo20_[, $invo156]_[, $invo156]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies""]"
+482,beastlyprime_pytorch-beginner-language-model,"$invo54_$invo77_[, ]_[, ]",0.0,0.0,,,[]
+483,nb_1016,"$invo38_$invo52_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+484,sujeetpardeshi_kernel3e3a44bc72,"$invo36_$invo38_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""Variable.method() pandas.DataFrame.replace""]"
+485,nb_184,"$invo19_$invo20_[, ]_[, ]",1.0,0.0,Train as test,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+486,nb_299,"$invo33_$invo34_[, ]_[, ]",1.0,0.0,Train as test,,[]
+487,srvkarn_animalpred,"$invo45_$invo46_[, ]_[, ]",1.0,0.0,Procedural Overlap Leakage,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"
+488,ahmedelsaied3210_exercise-random-forests,"$invo20_$invo21_[, ]_[, ]",0.0,0.0,,,[]
+489,aman152jain_kpmg-internship,"$invo36_$invo37_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies""]"
+490,vpkprasanna_categorical-encoding,"$invo186_$invo190_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"
+491,nb_197,"$invo109_$invo175_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies"", ""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies""]"
+492,2021-09-05-nb_2816,"$invo46_$invo50_[, ]_[, ]",0.0,1.0,,feature scaling,[]
+493,apollo2506_land-scene-classification,"$invo95_$invo97_[, ]_[, ]",0.0,0.0,,,[]
+494,2021-09-01-nb_604,"$invo95_$invo102_[, ]_[, ]",0.0,0.0,,,[]
+495,bmmidei_a-simple-bidirectional-lstm-with-glove,"$invo90_$invo94_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna""]"
+496,moazmagdy_titanic-survival-prediction,"$invo795_$invo796_[, ]_[, ]",1.0,0.0,train as test,,"[""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.qcut"", ""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+497,jasonjz_titanic-data-science-solutions-b356df,"$invo150_$invo151_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.cut"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.qcut""]"
+498,nb_195,"$invo220_$invo233_[, ]_[, ]",1.0,0.0,Train as test,,[]
+499,2021-09-15-nb_3436,"$invo9_$invo10_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+500,milkitten_aicamp-decision-tree-exercise-2,"$invo94_$invo95_[, ]_[, ]",0.0,0.0,,,"[""Variable.method() Unknown.fillna"", ""Variable.method() Unknown.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies""]"
+501,nb_224,"$invo17_$invo18_[, ]_[, ]",0.0,1.0,,categorical encoding,[]
+502,nb_300,"$invo11_$invo12_[, ]_[, ]",0.0,0.0,,,[]
+503,nb_205,"$invo15_$invo16_[, ]_[, ]",0.0,0.0,,,[]
+504,nb_239,"$invo36_$invo39_[, ]_[, ]",1.0,0.0,Procedural Overlap Leakage,,[]
+505,mthukral_forecasting-video-game-sales,"$invo129_$invo130_[, ]_[, ]",0.0,1.0,,imputation,"[""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace""]"
+506,harshkothari21_beginners-notebook-all-ml-models-eda,"$invo126_$invo130_[, ]_[, ]",0.0,1.0,,"Categorical Encoding
+Imputation","[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies""]"
+507,kunalchamoli_exercise-underfitting-and-overfitting,"$invo5_$invo6_[, ]_[, ]",0.0,0.0,,,[]
+508,nb_154,"$invo107_$invo108_[, ]_[, ]",0.0,1.0,,feature scaling,"[""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+509,bourosh_lab-3,"$invo22_$invo27_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies""]"
+510,nb_1209,"$invo132_$invo160_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform"", ""instance.method() sklearn.preprocessing.MinMaxScaler.transform""]"
+511,aashi20_housepriceprediction,"$invo192_$invo193_[, ]_[, ]",1.0,0.0,Train as test,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit"", ""instance.method() sklearn.preprocessing.LabelEncoder.transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit"", ""instance.method() sklearn.preprocessing.LabelEncoder.transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit"", ""instance.method() sklearn.preprocessing.LabelEncoder.transform""]"
+512,nb_1186,"$invo17_$invo18_[, ]_[, ]",0.0,0.0,,,[]
+513,2021-09-17-nb_1782,"$invo77_$invo78_[, ]_[, ]",1.0,1.0,Pre-split oversampling ,categorical encoding,"[""module.function() pandas.get_dummies"", ""instance.method() imblearn.over_sampling.ADASYN.fit_sample"", ""instance.method() imblearn.over_sampling.SMOTE.fit_sample"", ""instance.method() imblearn.over_sampling.RandomOverSampler.fit_resample"", ""instance.method() imblearn.under_sampling.RandomUnderSampler.fit_resample""]"
+514,ma7555_data-exploration-complement-naive-bayes-70,"$invo84_$invo85_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""attribute/subscript pandas.DataFrame.replace"", ""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform""]"
+515,nb_1197,"$invo17_$invo18_[, ]_[, ]",1.0,0.0,Train as test,,[]
+516,jazmad_modelling-more-than-2-5-goals-in-the-match-v1,"$invo142_$invo195_[, ]_[, ]",0.0,1.0,,imputation,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"
+517,nb_1168,"$invo22_$invo23_[, ]_[, ]",0.0,0.0,,,[]
+518,nb_1126,"$invo10_$invo11_[, ]_[, ]",1.0,0.0,Train as test,,[]
+519,nb_1067,"$invo13_$invo16_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies"", ""Variable.method() Unknown.replace""]"
+520,lumierebatalong_all-type-car-price-prediction-model,"$invo90_$invo92_[, $invo167]_[, $invo167]",0.0,0.0,,,[]
+521,nb_1120,"$invo29_$invo30_[, ]_[, ]",0.0,0.0,,,[]
+522,nb_1006,"$invo78_$invo86_[, ]_[, ]",0.0,0.0,,,[]
+523,jkroman2_team9-regression,"$invo118_$invo119_[, ]_[, ]",0.0,1.0,,"GroupBy-Aggregation
+Categorical Encoding
+Feature Scaling
+Imputation","[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit"", ""instance.method() sklearn.preprocessing.LabelEncoder.transform"", ""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+524,anubhav1772_appl-stock-price-trend-prediction-using-lstm,"$invo47_$invo57_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform"", ""instance.method() sklearn.preprocessing.MinMaxScaler.transform""]"
+525,joshuabeard_jumping-into-the-titanic-data,"$invo92_$invo93_[, $invo101]_[, $invo101]",0.0,0.0,,,[]
+526,nb_1060,"$invo51_$invo60_[, ]_[, ]",0.0,0.0,,,[]
+527,prajwalsamarth_ibm-attrition-unbalanced-dataset-using-smote,"$invo91_$invo93_[$invo123, $invo121]_[$invo123, $invo121]",0.0,1.0,,"categorical encoding
+feature scaling","[""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() imblearn.over_sampling.SMOTE.fit_resample""]"
+528,nb_252,"$invo165_$invo168_[, ]_[, ]",0.0,0.0,,,[]
+529,nb_256,"$invo122_$invo123_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript Unknown.replace"", ""attribute/subscript Unknown.replace""]"
+530,ziaali_binary-classification-titanic-model,"$invo70_$invo71_[, ]_[, ]",0.0,1.0,,"Imputation
+Discretization
+Categorical Encoding",[]
+531,charlesbird3_sklearn-svm,"$invo21_$invo37_[, $invo31]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit"", ""instance.method() sklearn.preprocessing.StandardScaler.transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform"", ""instance.method() sklearn.decomposition.PCA.fit"", ""instance.method() sklearn.decomposition.PCA.transform"", ""instance.method() sklearn.decomposition.PCA.transform""]"
+532,alexanderdbooth_nfl-big-data-bowl-wooooo,"$invo180_$invo181_[, ]_[, ]",0.0,1.0,,imputation,"[""attribute/subscript Unknown.fillna"", ""attribute/subscript Unknown.fillna"", ""attribute/subscript Unknown.fillna"", ""attribute/subscript Unknown.fillna"", ""module.function() pandas.get_dummies""]"
+533,nb_297,"$invo14_$invo105_[$invo317, $invo99]_[, $invo317]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.MinMaxScaler.fit"", ""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform"", ""Variable.method() pandas.DataFrame.fillna""]"
+534,nb_1005,"$invo99_$invo111_[, ]_[, ]",0.0,1.0,,categorical encoding,[]
+535,jongpago_kernel4bb7bd5ddb,"$invo188_$invo189_[, ]_[, ]",0.0,1.0,,discretization,"[""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.qcut"", ""attribute/subscript pandas.DataFrame.replace""]"
+536,mehmetlaudatekman_mushroom-classification-detailed-eda,"$invo32_$invo33_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies""]"
+537,nb_1170,"$invo17_$invo18_[, ]_[, ]",0.0,0.0,,,[]
+538,2021-09-12-nb_677,"$invo19_$invo20_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+539,nattaphat_titanic-sklearn-and-nn-tensorflow,"$invo94_$invo98_[, ]_[, ]",0.0,1.0,,feature scaling,"[""module.function() sklearn.preprocessing.scale""]"
+540,servietsky_flowers-tpu-multiple-cnn-voting,"$invo253_$invo254_[, ]_[, ]",0.0,0.0,,,[]
+541,nb_113,"$invo117_$invo119_[, ]_[, ]",0.0,0.0,,,[]
+542,nb_1224,"$invo328_$invo332_[, ]_[, ]",1.0,0.0,Train as test,,"[""attribute/subscript Any.replace"", ""attribute/subscript Any.replace"", ""module.function() pandas.get_dummies""]"
+543,nb_0,"$invo25_$invo26_[, ]_[, ]",1.0,0.0,Train as test,,[]
+544,nb_189,"$invo15_$invo16_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies""]"
+545,rickgeng97_cwur-university-rankings-analysis-by-rick-geng,"$invo85_$invo86_[, ]_[, ]",0.0,0.0,,,[]
+546,bbose71_kings-county-housing-done-in-class,"$invo28_$invo29_[, ]_[, ]",1.0,0.0,train as test,,[]
+547,aakashg1999_placement-prediction-model-building-and-hosting,"$invo95_$invo96_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform""]"
+548,tracyporter_titanic-ensemble,"$invo240_$invo241_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.cut"", ""module.function() pandas.cut"", ""module.function() pandas.cut"", ""module.function() pandas.cut""]"
+549,djousto_house-price-imputation-and-feature-engineering,"$invo169_$invo170_[, ]_[, ]",0.0,1.0,,Categorical Encoding,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies""]"
+550,qizarafzaal_census-income-prediction-using-gradient-booster,"$invo43_$invo44_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies""]"
+551,leelakrishnav_titanic-passenger-survival-prediction,"$invo135_$invo136_[, ]_[, ]",0.0,1.0,,Imputation,"[""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.cut""]"
+552,aharless_simple-linear-stacking-with-ranks-lb-0-9760,"$invo12_$invo14_[, ]_[, ]",0.0,1.0,,feature scaling,[]
+553,omarelejla_exercise-xgboost,"$invo31_$invo32_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+554,2021-09-07-nb_4061,"$invo9_$invo10_[, ]_[, ]",0.0,0.0,,,[]
+555,nb_1250,"$invo8_$invo9_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+556,nb_1003,"$invo26_$invo28_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace""]"
+557,saurabhrathor_eda-to-prediction-dietanic,"$invo182_$invo183_[, ]_[, ]",0.0,1.0,,discretization,"[""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.qcut""]"
+558,emetdan_a-journey-through-titanic,"$invo116_$invo117_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+559,smile26_titanic-distaster-prediction,"$invo83_$invo84_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.impute.SimpleImputer.fit_transform"", ""instance.method() sklearn.impute.SimpleImputer.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+560,munavarml_kernelb4b4c59c29,"$invo22_$invo24_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""Variable.method() pandas.DataFrame.replace""]"
+561,nb_301,"$invo24_$invo27_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit"", ""instance.method() sklearn.preprocessing.StandardScaler.transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+562,2021-09-23-nb_2646,"$invo42_$invo45_[, ]_[, ]",0.0,1.0,,imputation,"[""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform""]"
+563,2021-09-15-nb_281,"$invo36_$invo37_[, $invo41]_[, $invo41]",0.0,0.0,,,[]
+564,gautham11_building-predictive-models-with-sklearn-pipelines,"$invo93_$invo94_[, ]_[, ]",0.0,0.0,,,[]
+565,artgor_basic-eda,"$invo53_$invo55_[, ]_[, ]",0.0,1.0,,feature scaling,[]
+566,nb_1242,"$invo32_$invo34_[, ]_[, ]",0.0,0.0,,,[]
+567,carlaprv_exploring-titanic-data-and-features,"$invo60_$invo66_[, ]_[, ]",1.0,0.0,Train as test,,"[""module.function() pandas.cut""]"
+568,poojapuppala_titanicsurvivalprediction,"$invo115_$invo136_[, $invo123]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.OneHotEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform"", ""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+569,forwet_exercise-model-validation,"$invo4_$invo6_[, ]_[, ]",1.0,0.0,Train as test,,[]
+570,ycelulu_churn-prediction-models-yu,"$invo193_$invo195_[, ]_[, ]",0.0,1.0,,"Categorical Encoding
+Feature scaling","[""module.function() pandas.get_dummies""]"
+571,erdal002_flower-classification-with-transfer-learning,"$invo185_$invo205_[, ]_[, ]",0.0,0.0,,,[]
+572,cgurkan_mnist-with-pytorch-cnn,"$invo85_$invo136_[, ]_[, ]",0.0,0.0,,,[]
+573,monica9550_customer-reviews-sentimental-analysis,"$invo82_$invo87_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript Unknown.replace"", ""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.TfidfTransformer.fit_transform"", ""instance.method() sklearn.feature_extraction.text.TfidfTransformer.transform""]"
+574,aite20_linear-regression,"$invo12_$invo17_[, ]_[, ]",1.0,0.0,Train as test,,[]
+575,nb_1308,"$invo42_$invo44_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.cut""]"
+576,nb_227,"$invo20_$invo33_[, ]_[, ]",0.0,1.0,,categorical encoding,[]
+577,davinkie_leren-en-beslissen-group-15-competition-entry,"$invo284_$invo285_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript Unknown.fillna"", ""attribute/subscript Unknown.replace"", ""attribute/subscript Unknown.replace"", ""attribute/subscript Unknown.replace"", ""attribute/subscript Unknown.replace"", ""attribute/subscript Unknown.replace"", ""module.function() pandas.cut"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""instance.method() sklearn.preprocessing.LabelEncoder.fit_transform"", ""module.function() pandas.qcut""]"
+578,gargmanish_how-to-handle-imbalance-data-study-in-detail,"$invo39_$invo40_[, $invo128]_[, $invo128]",0.0,0.0,,feature scaling,[]
+579,nb_103,"$invo46_$invo59_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""module.function() pandas.get_dummies""]"
+580,nb_1024,"$invo131_$invo138_[, ]_[, ]",0.0,0.0,,,[]
+581,nb_1201,"$invo38_$invo39_[, ]_[, ]",0.0,0.0,,,[]
+582,aniketdogra_diamonds-analysis-and-prediction,"$invo106_$invo107_[, $invo153]_[, $invo153]",0.0,0.0,,,[]
+583,michaelzeng71_jigsaw-olid-solid-xlm-roberta-same-tokenizer,"$invo108_$invo192_[, ]_[, ]",0.0,0.0,,,[]
+584,nb_193,"$invo40_$invo44_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.MinMaxScaler.fit"", ""instance.method() sklearn.preprocessing.MinMaxScaler.transform"", ""instance.method() sklearn.preprocessing.MinMaxScaler.transform""]"
+585,nikschet_ecg-light-lstm-v9,"$invo142_$invo178_[, $invo168]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.MinMaxScaler.fit"", ""instance.method() sklearn.preprocessing.MinMaxScaler.transform""]"
+586,nb_304,"$invo105_$invo108_[, ]_[, ]",0.0,0.0,,,"[""instance.method() sklearn.preprocessing.StandardScaler.fit"", ""instance.method() sklearn.preprocessing.StandardScaler.transform"", ""instance.method() sklearn.preprocessing.StandardScaler.transform""]"
+587,2021-09-02-nb_3065,"$invo44_$invo47_[, ]_[, ]",0.0,0.0,,,"[""Variable.method() pandas.DataFrame.replace""]"
+588,nb_20,"$invo28_$invo29_[, ]_[, ]",0.0,1.0,,text vectorization,[]
+589,prateekatam_ble-rssi-localization,"$invo39_$invo47_[, ]_[, ]",0.0,1.0,,"categorical encoding
+discretizaion","[""module.function() pandas.cut"", ""module.function() pandas.get_dummies""]"
+590,guidiandrea_regression-with-lasso-and-xgboost,"$invo75_$invo79_[, ]_[, ]",1.0,0.0,Train as test,,"[""attribute/subscript Unknown.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies""]"
+591,2021-09-20-nb_296,"$invo158_$invo159_[, $invo179]_[, $invo179]",0.0,1.0,,feature scaling,"[""Variable.method() Unknown.fillna"", ""Variable.method() Unknown.fillna""]"
+592,vhenrique21_tarefa-4-pmr3508-2018-f4fcf75dda,"$invo100_$invo105_[, ]_[, ]",0.0,0.0,,,[]
+593,brendalf_data-science-for-social-good-in-practice,"$invo224_$invo228_[, ]_[, ]",0.0,1.0,,categorical encoding,"[""attribute/subscript pandas.DataFrame.replace"", ""module.function() pandas.get_dummies"", ""instance.method() sklearn.preprocessing.MinMaxScaler.fit_transform"", ""instance.method() sklearn.preprocessing.MinMaxScaler.transform""]"
+594,nb_104,"$invo296_$invo297_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript Any.replace"", ""attribute/subscript Any.replace"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+595,mpwolke_swear-words-in-mandarin,"$invo67_$invo68_[, ]_[, ]",0.0,1.0,,text vectorization,"[""instance.method() sklearn.feature_extraction.text.CountVectorizer.fit_transform""]"
+596,nglukhoa_titanic-exploration,"$invo122_$invo123_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.cut"", ""attribute/subscript Unknown.fillna"", ""module.function() pandas.cut"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"
+597,2021-09-30-nb_3594,"$invo54_$invo56_[, ]_[, ]",0.0,1.0,,feature scaling,"[""instance.method() sklearn.preprocessing.StandardScaler.fit_transform""]"
+598,bhillmann_knn-example-entry,"$invo12_$invo16_[, ]_[, ]",0.0,0.0,,,[]
+599,nico2601_starter-code-for-baseline-submission,"$invo19_$invo21_[, ]_[, ]",0.0,0.0,,,[]
+600,nb_242,"$invo25_$invo26_[, ]_[, ]",1.0,0.0,Train as test,,[]
+601,vgadevik_titanic-analysis,"$invo244_$invo245_[, ]_[, ]",0.0,1.0,,imputation,"[""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript pandas.DataFrame.replace"", ""attribute/subscript Unknown.fillna"", ""attribute/subscript Unknown.fillna""]"
+602,michalbrezk_simple-guide-to-house-prices-prediction-0-1-rmse,"$invo294_$invo334_[, ]_[, ]",0.0,1.0,,"Imputation
+Dimensionality Reduction
+Feature Scaling
+Categorical Encoding","[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript Unknown.fillna"", ""Variable.method() Unknown.fillna"", ""instance.method() sklearn.preprocessing.RobustScaler.fit_transform"", ""instance.method() sklearn.decomposition.PCA.fit_transform""]"
+603,bjwang112006_class-the-attacker-is-success-or-fail,"$invo17_$invo47_[, ]_[, ]",0.0,0.0,,,[]
+604,kentdaniel_house-price,"$invo182_$invo188_[, ]_[, ]",0.0,1.0,,dimensionality reduction,"[""instance.method() sklearn.decomposition.PCA.fit_transform"", ""module.function() pandas.get_dummies""]"
+605,kei999_house-analytics,"$invo13_$invo14_[, ]_[, ]",0.0,0.0,,,[]
+606,ngbolin_titanicpy-score-0-80382,"$invo440_$invo477_[, ]_[, ]",0.0,1.0,,groupby-aggregation,[]
+607,alphazanno_exercise-xgboost,"$invo27_$invo28_[, ]_[, ]",0.0,0.0,,,"[""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+608,goldenmetric_a-journey-through-titanic,"$invo115_$invo116_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""attribute/subscript pandas.DataFrame.fillna"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies"", ""module.function() pandas.get_dummies""]"
+609,mathchi_classify-models-using-for-breast-cancer-wisconsin,"$invo55_$invo56_[, ]_[, ]",0.0,1.0,,feature scaling,[]
+610,2021-09-04-nb_1087,"$invo72_$invo86_[, ]_[, ]",0.0,0.0,,,[]
+611,ananda24_kernel702817cc75,"$invo17_$invo18_[, ]_[, ]",1.0,0.0,Train as test,,"[""module.function() pandas.get_dummies""]"
+612,2021-09-01-nb_1671,"$invo32_$invo33_[, ]_[, ]",0.0,1.0,,text vectorization,"[""instance.method() sklearn.feature_extraction.text.TfidfVectorizer.fit_transform""]"
+613,architasukhwani_2016b4a70741g-final,"$invo188_$invo189_[, ]_[, ]",0.0,0.0,,,"[""attribute/subscript pandas.DataFrame.fillna"", ""attribute/subscript pandas.DataFrame.fillna""]"

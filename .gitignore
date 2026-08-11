@@ -1,0 +1,95 @@
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.pyo
+.claude/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+myenv/
+ENV/
+leakenv/
+.venv/
+
+
+data/files/
+# ================================
+# Jupyter
+# ================================
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Jupyter runtime
+.ipython/
+
+# ================================
+# Logs
+# ================================
+*.log
+logs/
+wandb/
+runs/
+
+# ================================
+# OS files
+# ================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ================================
+# IDE / Editors
+# ================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ================================
+# Temporary files
+# ================================
+*.tmp
+*.temp
+*.bak
+
+# ================================
+# PyTorch / DGL artifacts
+# ================================
+*.pt
+*.pth
+*.ckpt
+*.dgl
+*.pickle
+*.pkl
+
+# ================================
+# Large datasets (if regenerated)
+# ================================
+Data/generated/
+Data/cache/
+Data/intermediate/
+
+# ================================
+# Coverage / Testing
+# ================================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ================================
+# Environment files (optional)
+# ================================
+.env
+.env.*
